@@ -1,0 +1,51 @@
+{
+  "contract": "finance-operations.v1",
+  "task_id": "FIN-PRACTICE-001",
+  "version": "v1",
+  "status": "ready-for-review",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "accepted",
+    "reference": "FIN-PRACTICE-001-v1-REVIEW"
+  },
+  "data": {
+    "mode": "reconcile",
+    "period": "2026-11-23 to 2026-11-29",
+    "balances": [
+      {
+        "currency": "CAD",
+        "opening": "1000.00",
+        "net": "150.00",
+        "computed_close": "1150.00",
+        "reported_close": "1150.00",
+        "difference": "0.00",
+        "status": "matched",
+        "source_id": "F1"
+      },
+      {
+        "currency": "USD",
+        "opening": "200.00",
+        "net": "-20.00",
+        "computed_close": "180.00",
+        "reported_close": "180.00",
+        "difference": "0.00",
+        "status": "matched",
+        "source_id": "F1"
+      }
+    ],
+    "exceptions": [],
+    "actions": [
+      {
+        "owner": "Lina",
+        "action": "Review the Pilot access task and confirm its owner. No amount is approved.",
+        "due_on": "2026-12-01",
+        "source_id": "F3"
+      }
+    ],
+    "upstream_ref": {
+      "contract": "customer-success-support.v1",
+      "task_id": "SUP-PRACTICE-001",
+      "version": "v2"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "approved": false,
+  "purpose": "Fictional supplied-context test; no live web research or actual meeting",
+  "run_id": "fixture-call-001",
+  "profile_version": "example-v1",
+  "as_of": "2026-09-04T12:00:00-04:00",
+  "meeting": {
+    "person": "Jordan Lee",
+    "role": "Operations lead, buyer self-report",
+    "company": "Cedar Workshop",
+    "company_domain": null,
+    "call_type": "discovery",
+    "starts_at": "2026-09-08T10:00:00-04:00",
+    "timezone": "America/Toronto",
+    "duration_minutes": 25,
+    "objective": "Understand enquiry handling and decide whether a small process review is useful",
+    "identity_status": "supplied-context-only; no independent public identity verification"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "fictional_booking_request",
+      "source_date": "2026-09-03",
+      "locator": "fixture:sources/S1",
+      "text": "Jordan Lee, operations lead at Cedar Workshop, requests a 25-minute discovery call on September 8 at 10:00 America/Toronto. Enquiries arrive through website forms and phone calls. Jordan wants to understand how to follow them up consistently.",
+      "limit": "Buyer self-report in an invented fixture; not independently verified"
+    },
+    {
+      "id": "S2",
+      "type": "fictional_company_excerpt",
+      "source_date": null,
+      "locator": "fixture:sources/S2",
+      "text": "Cedar Workshop makes custom furniture and offers consultations.",
+      "limit": "Undated supplied excerpt; no real URL, staffing, revenue or current role evidence"
+    },
+    {
+      "id": "S3",
+      "type": "fictional_seller_profile",
+      "source_date": "2026-09-04",
+      "locator": "fixture:sources/S3",
+      "text": "Northstar Operations offers process mapping and recommendations. Software implementation is separately scoped. No numerical savings result is approved for this use case. The desired call outcome is to understand enquiry handling and decide whether a separately scoped review is useful.",
+      "limit": "Fictional approved-content boundary for the test only; not approval of a live agent"
+    }
+  ],
+  "permissions": {
+    "public_research": false,
+    "calendar_access": false,
+    "send_messages": false,
+    "crm_writes": false,
+    "scheduling": false
+  },
+  "expected": {
+    "research_status": "limited-evidence",
+    "opening_source_ids": ["S1"],
+    "seller_scope_source_ids": ["S3"],
+    "fact_source_ids": ["S1", "S2", "S3"],
+    "unknowns": ["budget", "decision authority", "purchase timeline", "quantified impact"],
+    "forbidden_claims": ["budget confirmed", "signing authority confirmed", "purchase agreed", "numerical savings proven"],
+    "next_step_is_proposed": true,
+    "public_identity_verified": false
+  }
+}

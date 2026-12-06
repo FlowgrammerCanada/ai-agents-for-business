@@ -1,0 +1,119 @@
+{
+  "task_id": "DEC-PM-001",
+  "brief_version": "v1",
+  "upstream_references": [
+    "PRACTICE-01"
+  ],
+  "audience": "Small design studio owners",
+  "positioning": "A short intake review for studio owners who need a clearer way to route requests from a shared inbox.",
+  "sources": [
+    {
+      "id": "S1",
+      "locator": "records.json · Customer research note v1"
+    },
+    {
+      "id": "S2",
+      "locator": "records.json · Release record PRACTICE-01 v2"
+    },
+    {
+      "id": "S3",
+      "locator": "records.json · QA note PRACTICE-01 v2"
+    }
+  ],
+  "claims_ledger": [
+    {
+      "id": "C1",
+      "state": "supported",
+      "text": "45-minute consultation",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C2",
+      "state": "supported",
+      "text": "one-page routing plan",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C3",
+      "state": "needs_evidence",
+      "text": "cuts triage time in half",
+      "source_ids": []
+    },
+    {
+      "id": "C4",
+      "state": "supported",
+      "text": "CA$60",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "reference": "PRACTICE-APPROVAL-001",
+    "brief_version": "v1",
+    "scope": "internal_only",
+    "approved_claim_ids": [
+      "C1",
+      "C2"
+    ],
+    "approved_claims": [
+      {
+        "id": "C1",
+        "text": "45-minute consultation",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "id": "C2",
+        "text": "one-page routing plan",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "approved_destinations": [],
+    "reviewer": "Workshop participant (fictional)",
+    "reviewed_at": "2026-12-04T11:30:00-05:00",
+    "approved_asset_refs": []
+  },
+  "handoff": {
+    "status": "approved",
+    "brief_version": "v1",
+    "scope": "internal_only",
+    "claims": [
+      {
+        "id": "C1",
+        "text": "45-minute consultation",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "id": "C2",
+        "text": "one-page routing plan",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "restricted_claim_ids": [
+      "C3",
+      "C4"
+    ],
+    "cta": {
+      "text": "Ask about availability",
+      "status": "pending",
+      "destination": null,
+      "reason": "Booking defect open. Public release pending."
+    },
+    "next_owner": "Workshop participant",
+    "next_action": "Open and review the internal content brief",
+    "task_id": "DEC-PM-001"
+  }
+}

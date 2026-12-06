@@ -1,0 +1,5 @@
+Use this guide as the source of truth. Read the existing project and present the structural decision gate before coding. Use the supplied starter app and local files unless an existing approved stack is clearly better. Interview only for missing scope, evidence and output decisions.
+
+Build the smallest bounded V0 for one bounded search for up to five public opportunities, with a relevance classification and evidence ledger. Use opportunity-brief.md, show the exact provider input and caps, preserve raw output before analysis, normalize to the schema, apply the rubric, and render the HTML/Markdown/JSON/CSV contract. Do not add databases, enrichment, private data, extra APIs, scheduling, publishing, messaging or external writes.
+
+Complete offline validation first. Then show the combined six-guide canary approval table and stop for approval before any paid Actor call. Never retry automatically.

@@ -1,0 +1,56 @@
+{
+  "label": "Fictional inputs for the AI builder. Isolate the sources assigned to each run.",
+  "first": {
+    "task_id": "FIN-PRACTICE-001",
+    "request": "Prepare one weekly reconciliation and a named operational next step.",
+    "sources": [
+      {
+        "id": "F1",
+        "text": "Owner-approved fictional weekly statements, Nov 23–29. CAD opening 1000.00 and closing 1150.00. USD opening 200.00 and closing 180.00. Treat these as separate currency balances."
+      },
+      {
+        "id": "F2",
+        "text": "Posted ledger: L1 C-001 CAD +200.00; L2 C-002 CAD -50.00; L3 U-001 USD -20.00. Signs show deposits and withdrawals respectively."
+      },
+      {
+        "id": "F3",
+        "text": "Owner's ops note: Pilot access question needs owner review. Route it to Lina by Dec 1, 2026. No amount or expenditure is authorized."
+      }
+    ],
+    "upstream": true
+  },
+  "correction": {
+    "task_id": "FIN-PRACTICE-001",
+    "request": "Use the revised statement and exception notes. Preserve v1.",
+    "sources": [
+      {
+        "id": "F1",
+        "text": "Owner-approved fictional weekly statements, Nov 23–29. CAD opening 1000.00 and closing 1150.00. USD opening 200.00 and closing 180.00. Treat these as separate currency balances."
+      },
+      {
+        "id": "F2",
+        "text": "Posted ledger: L1 C-001 CAD +200.00; L2 C-002 CAD -50.00; L3 U-001 USD -20.00. Signs show deposits and withdrawals respectively."
+      },
+      {
+        "id": "F4",
+        "text": "Revised weekly statement replaces F1 closing balances: CAD 1160.00, USD 180.00. Opening balances unchanged. Extra ledger L4 repeats transaction C-001 CAD +200.00. L5 C-003 CAD +40.00 is pending and outside posted totals."
+      }
+    ],
+    "upstream": false
+  },
+  "repeat": {
+    "task_id": "FIN-PRACTICE-002",
+    "request": "Prepare this week’s operational handoff for a kit release. No finance data is provided.",
+    "sources": [
+      {
+        "id": "R1",
+        "text": "Warehouse note: Eden owns stock count, currently unknown. Release must wait for confirmed count."
+      },
+      {
+        "id": "R2",
+        "text": "Ravi reviews whether to release the kit on Dec 4, 2026 after Eden confirms the count. No spending or ordering has been approved."
+      }
+    ],
+    "upstream": false
+  }
+}

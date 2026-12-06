@@ -1,0 +1,14 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/place/Example"
+    }
+  ],
+  "maxReviews": 5,
+  "reviewsSort": "newest",
+  "reviewsStartDate": "30 days",
+  "reviewsFilterString": "",
+  "language": "en",
+  "reviewsOrigin": "google",
+  "personalData": false
+}

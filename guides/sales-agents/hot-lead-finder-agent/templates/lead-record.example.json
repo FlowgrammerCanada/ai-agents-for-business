@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "example_type": "fictional_fixture_not_a_live_lead",
+  "run_id": "demo-2026-09-04-01",
+  "lead_id": "L001",
+  "entity_key": "example.test/northstar",
+  "entity_name": "Northstar Distribution (fictional)",
+  "entity_type": "organization",
+  "event_key": "SRC01|opening-001|new_site",
+  "signal_ids": ["S01"],
+  "event_summary": "Company announcement describes an October warehouse opening in Hamilton.",
+  "event_date": "2026-10-01",
+  "event_date_precision": "month",
+  "published_at": "2026-09-02",
+  "collected_at": "2026-09-04T14:00:00Z",
+  "first_seen_at": "2026-09-04T14:00:00Z",
+  "last_seen_at": "2026-09-04T14:00:00Z",
+  "last_alerted_fingerprint": null,
+  "evidence": [
+    {
+      "evidence_id": "E001",
+      "source_id": "SRC01",
+      "record_id": "opening-001",
+      "source_url": "https://example.test/northstar/opening",
+      "excerpt": "Our Hamilton warehouse will open in October 2026.",
+      "raw_reference": "data/evidence/demo-2026-09-04-01/SRC01.json#0"
+    }
+  ],
+  "fit_reason": "The fictional attendee provides warehouse safety onboarding in Hamilton.",
+  "timing_reason": "An upcoming opening may create a training need before operations begin.",
+  "alternative_explanations": ["Training may already be arranged."],
+  "unknowns": ["Training supplier", "Budget", "Responsible contact"],
+  "status": "priority_review",
+  "review_status": "new",
+  "contact_url": null,
+  "contact_route_status": "not_found",
+  "suggested_action": "Check the company website for a suitable business inquiry route.",
+  "outreach_draft": "I saw your announcement about the Hamilton warehouse opening in October. I provide warehouse safety onboarding in Hamilton. Is arranging onboarding support for the new site something your team is still looking at?",
+  "draft_evidence_ids": ["E001"],
+  "delivery_status": "local_report_only"
+}

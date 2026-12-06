@@ -1,0 +1,13 @@
+{
+  "name": "ai-growth-engine-starter-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check src/apify-client.mjs && node --check src/storage.mjs && node --check src/analyze.mjs && node --check public/app.js"
+  }
+}

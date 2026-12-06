@@ -1,0 +1,1 @@
+agent_id,resource_or_tool,read_allowed,write_allowed,send_allowed,approval_required,enforcement_type,enforcement_location,test_id,test_status,limitation

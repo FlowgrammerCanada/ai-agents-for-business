@@ -1,0 +1,2 @@
+target_id,name,target_role,source,google_maps_url,place_id,business_question,max_reviews
+business-a,Example Business,own,google_maps,https://www.google.com/maps/place/EXAMPLE,,What language reveals the strongest offer and experience gaps?,25

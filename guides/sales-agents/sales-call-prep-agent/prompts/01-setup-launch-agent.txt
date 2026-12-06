@@ -1,0 +1,16 @@
+I am using this guide. Set up the build workflow without starting a build yet.
+
+Repo folder: [replace with the full path to the folder you downloaded or cloned from GitHub, or say that files are attached]
+This guide's folder inside the repo: guides/sales-agents/sales-call-prep-agent/
+
+Read guides/sales-agents/sales-call-prep-agent/setup/START-HERE.md, guides/sales-agents/sales-call-prep-agent/setup/SETUP.md, skills/launch-agent/SKILL.md and skills/launch-agent/USAGE.md from the repo folder. Tell me which files you can read. If a needed file is missing, ask for that file rather than guessing its contents.
+
+Identify my actual AI environment and what it can do. Check file access, persistent storage, code execution, research, agent calls and scheduling only as relevant, without changing accounts or configuration. Do not infer runtime capabilities from the model's name.
+
+Use the launch-agent skill in the repo's skills/ folder. If it is already installed, compare its location and content; do not overwrite an existing copy without my approval. If native skill loading is unavailable, follow the bundled instructions as a portable workflow and state the limitation. Do not pretend a slash command works or that a manual handoff is an automatic multi-agent system.
+
+Confirm a permanent working folder separate from this repo's templates. With my folder choice, use a harmless file create/read test and save SETUP-CHECK.md. Never use a cache, temporary directory or chat-only attachment as the sole copy of my work.
+
+Do not install all optional skills, buy tools, connect accounts, expose services, start schedules, send messages or upgrade my AI runtime. Ask before any such action is needed.
+
+Return a short readiness report: what works, what is untested or missing, and the next step. Ask which of the four builds I want. If I already chose one, keep that choice and point me to its build prompt. Do not repeat setup or the business interview unnecessarily.

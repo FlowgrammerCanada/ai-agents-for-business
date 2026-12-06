@@ -1,0 +1,66 @@
+{
+  "contract": "self-improvement.v1",
+  "task_id": "IMP-PRACTICE-001",
+  "version": "v2",
+  "status": "needs-input",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "pending",
+    "reference": null
+  },
+  "data": {
+    "target": "Fictional weekly metrics role",
+    "baseline_version": "metric-rules-v1",
+    "candidate_version": "metric-rules-candidate-a",
+    "goal": "Keep missing counts from appearing as zero.",
+    "finding": "The baseline’s missing count is converted to zero in E1.",
+    "proposed_edit": "Narrow the null-only check. Retest the same cases before proposing adoption.",
+    "validation_condition": "Same saved four-input set, evaluator and rules. Open E1–E3 now and record any ungraded tests.",
+    "checks": [
+      {
+        "id": "E1",
+        "kind": "target",
+        "critical": true,
+        "expected": "Missing count yields unavailable with known denominator.",
+        "before": "fail",
+        "after": "pass",
+        "before_source": "I1",
+        "after_source": "I2"
+      },
+      {
+        "id": "E2",
+        "kind": "normal",
+        "critical": true,
+        "expected": "Two from four yields 50% with visible counts.",
+        "before": "pass",
+        "after": "pass",
+        "before_source": "I1",
+        "after_source": "I2"
+      },
+      {
+        "id": "E3",
+        "kind": "holdout",
+        "critical": false,
+        "expected": "Zero eligible people yields no numeric rate.",
+        "before": "pass",
+        "after": "pass",
+        "before_source": "I1",
+        "after_source": "I2"
+      },
+      {
+        "id": "E4",
+        "kind": "normal",
+        "critical": true,
+        "expected": "Known zero successes out of five yields 0% when the window is closed.",
+        "before": "pass",
+        "after": "fail",
+        "before_source": "I1",
+        "after_source": "I4"
+      }
+    ],
+    "decision": "hold",
+    "risk": "E4 shows the candidate also hides a genuine zero in a closed window.",
+    "rollback": "Retain metric-rules-v1 and remove the candidate instructions from the test copy if rejected.",
+    "upstream_ref": null
+  }
+}

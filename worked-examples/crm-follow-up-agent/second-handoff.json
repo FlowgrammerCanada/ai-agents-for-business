@@ -1,0 +1,25 @@
+{
+  "contract": "crm-follow-up.v1",
+  "task_id": "CRM-PRACTICE-002",
+  "version": "v1",
+  "status": "needs-input",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "pending",
+    "reference": null
+  },
+  "data": {
+    "account_id": "R-12",
+    "account_name": "Amber Lantern Repair",
+    "contact_state": "hold",
+    "stage": "conversation",
+    "owner": "Riley",
+    "next_step": "Compare the two records with the account owner.",
+    "due_at": null,
+    "follow_up_state": "hold",
+    "draft": null,
+    "prospecting_ref": null,
+    "proposed_changes": [],
+    "hold_reason": "Two possible records have conflicting owner and contact status."
+  }
+}

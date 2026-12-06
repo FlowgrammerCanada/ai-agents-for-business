@@ -1,0 +1,60 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "",
+    "recurring_job": "",
+    "audience": "",
+    "limits": [],
+    "reviewer": null
+  },
+  "agent": {
+    "name": "Finance and Operations Agent",
+    "route": null,
+    "location": null,
+    "method_location": null,
+    "reopen": null
+  },
+  "scope": {
+    "status": "pending",
+    "owner": null,
+    "reference": null,
+    "read": [],
+    "write": [],
+    "allowed": [],
+    "excluded": [
+      "Move money or make purchases",
+      "Change bank or accounting records",
+      "File taxes or produce investment, audit or filing advice",
+      "Automatically release, schedule or send"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": null,
+      "request": null,
+      "expected": null,
+      "status": "untested"
+    },
+    {
+      "task_id": null,
+      "request": null,
+      "expected": null,
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "scope",
+    "task_id": null,
+    "version": null,
+    "artifacts": [],
+    "next_action": "Read back the scope."
+  }
+}

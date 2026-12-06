@@ -1,0 +1,5 @@
+Resume my Sales Pipeline Builder build in [REPLACE WITH MY PERMANENT PROJECT FOLDER].
+
+Read the existing build-sheet.json, stage configuration, overview, outcome, test evidence, LAUNCH.md and NEXT-DIRECTIONS.md before changing anything. Reuse approved decisions; do not restart the interview or overwrite my data with examples.
+
+Briefly tell me what is working, what is incomplete and the next useful step. Preserve live records and make a safe backup before any migration or import. Continue the approved scope and retest affected behaviour. Ask before changing stage meanings, adding integrations or enabling external actions.

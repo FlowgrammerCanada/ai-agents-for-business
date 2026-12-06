@@ -1,0 +1,7 @@
+Use Build Guide 5 — SEO Opportunity Finder as the source of truth.
+
+Read `seo-context.md`, the Actor input, schema, rubric, report specification and shared starter-app contract. Inspect the existing project first and present one recommended structural configuration.
+
+Build the smallest V0: one offer/ICP, up to three approved competitor domains or blog URL sets, one allowlisted Website Content Crawler, three-to-five-page canary, maximum 100 pages, ten opportunities and one complete evidence-backed brief. Preserve raw pages before analysis and keep local files as the source of truth.
+
+Show the exact URLs, depth, page cap, disabled settings, absolute charge ceiling and output paths before any paid call. Do not add keyword data, rankings, analytics, Search Console, a database, an LLM, CMS, scheduling, publishing or external writes. Do not copy competitor language. Stop after the acceptance test passes.

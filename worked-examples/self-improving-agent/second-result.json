@@ -1,0 +1,38 @@
+{
+  "contract": "self-improvement.v1",
+  "task_id": "IMP-PRACTICE-002",
+  "version": "v1",
+  "status": "needs-input",
+  "sources": [
+    {
+      "id": "R1",
+      "locator": "practice/inputs.json · R1"
+    }
+  ],
+  "evidence_ids": [
+    "R1"
+  ],
+  "details": {
+    "target": "Fictional onboarding role",
+    "baseline_version": "onboarding-v3",
+    "candidate_version": null,
+    "goal": "Avoid promising pilot access before verification.",
+    "finding": "A draft promises pilot access while plan eligibility is unresolved.",
+    "proposed_edit": "Require the approved plan and policy version before any access promise.",
+    "validation_condition": null,
+    "checks": [],
+    "decision": "insufficient-evidence",
+    "risk": "Candidate output has not been observed.",
+    "rollback": "Leave onboarding-v3 in place and use a separate candidate copy.",
+    "upstream_ref": null
+  },
+  "next_action": "Onboarding owner approves a separate candidate and test case.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

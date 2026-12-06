@@ -1,0 +1,8 @@
+rule_id,dimension,max_points,condition,evidence_field,missing_treatment,notes
+R001,category_fit,35,"Primary Maps category exactly matches an approved ICP category",categoryName,"Unknown; 0 points","Use an explicit approved-category list"
+R002,geography_fit,15,"Normalized address is inside the approved geography",address,"Unknown; 0 points","Do not infer service area beyond the listing"
+R003,offer_relevant_signal,15,"An approved service or attribute is explicitly present",additionalInfo,"Unknown; 0 points","Customize to the offer before running"
+R004,offer_relevant_signal,15,"A second approved Maps-visible signal is explicitly present",description,"Unknown; 0 points","Never translate absence into pain or intent"
+R005,evidence_completeness,10,"Listing has source URL, stable place ID, category and address",url|placeId|categoryName|address,"Award only for fields present","Measures confidence, not customer need"
+R006,public_reachability,5,"A public business website is present",website,"Unknown; 0 points","No email enrichment"
+R007,public_reachability,5,"A public business phone number is present",phone,"Unknown; 0 points","Business channel only; no contact identity"

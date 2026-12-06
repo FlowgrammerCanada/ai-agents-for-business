@@ -1,0 +1,57 @@
+{
+  "task_id": "CC-PRACTICE-002",
+  "version": "v1",
+  "channel": "email",
+  "audience": "New members of a tool library",
+  "sources": [
+    {
+      "id": "R1",
+      "locator": "Practice records · fictional tool library brief v1"
+    }
+  ],
+  "claims": [
+    {
+      "text": "20-minute orientation",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "text": "written borrowing guide",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "held_phrases": [],
+  "angles": [
+    "Explain the first visit",
+    "Give members a simple next step"
+  ],
+  "chosen_angle": "Give members a simple next step",
+  "copy": "Subject: Ready for your first tool library visit?\n\nNew to the tool library? Start with a 20-minute orientation.\n\nWe’ll explain how to borrow tools and give you a written borrowing guide.\n\nReply to request an orientation.",
+  "cta": {
+    "text": "Reply to request an orientation.",
+    "state": "reply",
+    "destination": null,
+    "source_id": "R1"
+  },
+  "creative": {
+    "format": "Text-only email",
+    "direction": "Use a clear subject, two short paragraphs and a single reply prompt.",
+    "on_asset_text": "",
+    "accessibility": "The copy contains all essential information. No image is proposed.",
+    "asset": {
+      "state": "concept",
+      "reference": null,
+      "rights_source_id": null
+    }
+  },
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

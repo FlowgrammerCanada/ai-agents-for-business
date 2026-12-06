@@ -1,0 +1,44 @@
+{
+  "name": "My AI Growth Engine",
+  "description": "Customize this shell using one selected build guide.",
+  "activeActorId": "apify/website-content-crawler",
+  "allowedActorIds": [
+    "apify/website-content-crawler",
+    "compass/crawler-google-places",
+    "apify/google-search-scraper",
+    "apify/instagram-scraper",
+    "compass/google-maps-reviews-scraper"
+  ],
+  "maxDatasetItems": 100,
+  "maxTotalChargeUsd": 0.5,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {
+      "field": "startUrls",
+      "label": "starting URLs",
+      "type": "arrayLength",
+      "minimum": 1,
+      "maximum": 5
+    },
+    {
+      "field": "maxCrawlPages",
+      "label": "crawl pages",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 25
+    }
+  ],
+  "defaultInput": {
+    "startUrls": [
+      {
+        "url": "https://example.com"
+      }
+    ],
+    "crawlerType": "playwright:adaptive",
+    "maxCrawlDepth": 1,
+    "maxCrawlPages": 3,
+    "respectRobotsTxtFile": true,
+    "useSitemaps": false
+  }
+}

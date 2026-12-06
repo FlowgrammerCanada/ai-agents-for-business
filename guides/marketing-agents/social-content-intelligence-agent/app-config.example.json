@@ -1,0 +1,57 @@
+{
+  "name": "Social Content Intelligence",
+  "description": "Bounded evidence-first ${g.noun} workflow.",
+  "activeActorId": "apify/instagram-scraper",
+  "allowedActorIds": [
+    "apify/instagram-scraper"
+  ],
+  "maxDatasetItems": 15,
+  "maxTotalChargeUsd": 0.25,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {
+      "field": "directUrls",
+      "label": "public account URLs",
+      "type": "arrayLength",
+      "minimum": 1,
+      "maximum": 3
+    },
+    {
+      "field": "resultsLimit",
+      "label": "posts per account",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5
+    }
+  ],
+  "disabledAddOns": [
+    "cookies",
+    "customHttpHeaders",
+    "privateUrls",
+    "enrichment",
+    "personalData",
+    "reviews",
+    "comments",
+    "stories",
+    "mentions",
+    "aiOverview",
+    "aiMode",
+    "thirdPartySearch",
+    "ads",
+    "emailVerification",
+    "crm",
+    "messaging",
+    "publishing"
+  ],
+  "defaultInput": {
+    "resultsType": "posts",
+    "directUrls": [
+      "https://www.instagram.com/apifytech/"
+    ],
+    "resultsLimit": 5,
+    "onlyPostsNewerThan": "30 days",
+    "skipPinnedPosts": true,
+    "addParentData": true
+  }
+}

@@ -1,0 +1,37 @@
+Use BUILD-GUIDE.md as the source of truth and build the smallest complete V0 Prospect List Builder.
+
+Before changing code or starting a paid Actor run:
+
+1. Inspect the existing project and reusable starter application.
+2. Read icp.md, scoring-rubric.example.csv, app-config.example.json, apify-input.example.json, prospect-schema.example.json and HTML-REPORT-SPEC.md.
+3. Present one concise recommended configuration covering:
+   - existing stack or the supplied starter app
+   - local file output locations
+   - APIFY_TOKEN secret location
+   - Actor ID
+   - exact searchStringsArray
+   - exact locationQuery
+   - canary item cap
+   - full-run item cap
+   - absolute charge ceiling
+4. Identify missing ICP facts or scoring rules that cannot be inferred safely.
+5. Ask for approval of those structural and paid-run decisions.
+
+Do not create a database, add an LLM API, enable enrichment, scrape reviews, crawl prospect websites, connect a CRM, schedule runs or draft/send outreach in V0.
+
+After approval:
+
+- customize the app's Configure, Run History and Results views;
+- keep the Actor allowlist and caps enforced server-side;
+- run a three-to-five-place canary before a run of up to 20;
+- preserve the raw Actor dataset before normalization or scoring;
+- deduplicate by normalized domain, then place ID, then a conservative name/address key;
+- apply exclusions before scoring;
+- award points only when a named rule and evidence ID support them;
+- mark unavailable or ambiguous facts Unknown and award zero;
+- produce only a short evidence-bound conversation angle, not an outreach message;
+- generate raw JSON, normalized JSON, prospects CSV, summary Markdown and a friendly local HTML report;
+- validate all counts, evidence links, exports, scope boundaries and secret handling.
+
+Stop when one capped, reviewable Maps-only list passes the V0 outcome rubric. Put reviews, website research, enrichment, CRM work, outreach and scheduling in NEXT-DIRECTIONS.md.
+

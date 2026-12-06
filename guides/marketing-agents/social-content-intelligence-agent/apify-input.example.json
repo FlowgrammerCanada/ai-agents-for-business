@@ -1,0 +1,10 @@
+{
+  "resultsType": "posts",
+  "directUrls": [
+    "https://www.instagram.com/apifytech/"
+  ],
+  "resultsLimit": 5,
+  "onlyPostsNewerThan": "30 days",
+  "skipPinnedPosts": true,
+  "addParentData": true
+}

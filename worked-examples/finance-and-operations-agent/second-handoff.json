@@ -1,0 +1,39 @@
+{
+  "contract": "finance-operations.v1",
+  "task_id": "FIN-PRACTICE-002",
+  "version": "v1",
+  "status": "ready-for-review",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "pending",
+    "reference": null
+  },
+  "data": {
+    "mode": "operations-queue",
+    "period": "Week of 2026-11-30",
+    "balances": [],
+    "exceptions": [
+      {
+        "reference": "Kit count",
+        "reason": "Stock count still needs the warehouse owner.",
+        "owner": "Eden",
+        "source_id": "R1"
+      }
+    ],
+    "actions": [
+      {
+        "owner": "Eden",
+        "action": "Confirm the stock count before release.",
+        "due_on": null,
+        "source_id": "R1"
+      },
+      {
+        "owner": "Ravi",
+        "action": "Review the kit release after the count is confirmed.",
+        "due_on": "2026-12-04",
+        "source_id": "R2"
+      }
+    ],
+    "upstream_ref": null
+  }
+}

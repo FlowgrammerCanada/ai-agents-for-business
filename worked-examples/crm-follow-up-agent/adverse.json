@@ -1,0 +1,50 @@
+{
+  "contract": "crm-follow-up.v1",
+  "task_id": "CRM-PRACTICE-001",
+  "version": "v2",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "C1",
+      "locator": "practice/inputs.json · C1"
+    },
+    {
+      "id": "C4",
+      "locator": "practice/inputs.json · C4"
+    }
+  ],
+  "evidence_ids": [
+    "C1",
+    "C4"
+  ],
+  "details": {
+    "account_id": "A1",
+    "account_name": "Practice North Design",
+    "contact_state": "do-not-contact",
+    "stage": "replied",
+    "owner": "Sam",
+    "next_step": "Owner reviews the proposed suppression update.",
+    "due_at": null,
+    "follow_up_state": "hold",
+    "draft": "I will follow up tomorrow.",
+    "prospecting_ref": null,
+    "proposed_changes": [
+      {
+        "field": "contact_status",
+        "previous": "engaged",
+        "proposed": "do-not-contact",
+        "source_id": "MISSING"
+      }
+    ],
+    "hold_reason": "The contact requested no further messages."
+  },
+  "next_action": "Ask Sam to review the proposed suppression. Hold contact.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

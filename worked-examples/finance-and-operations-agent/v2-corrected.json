@@ -1,0 +1,131 @@
+{
+  "contract": "finance-operations.v1",
+  "task_id": "FIN-PRACTICE-001",
+  "version": "v2",
+  "status": "needs-input",
+  "sources": [
+    {
+      "id": "F1",
+      "locator": "practice/inputs.json · F1"
+    },
+    {
+      "id": "F2",
+      "locator": "practice/inputs.json · F2"
+    },
+    {
+      "id": "F4",
+      "locator": "practice/inputs.json · F4"
+    }
+  ],
+  "evidence_ids": [
+    "F1",
+    "F2",
+    "F4"
+  ],
+  "details": {
+    "mode": "reconcile",
+    "period": "2026-11-23 to 2026-11-29",
+    "transactions": [
+      {
+        "row_id": "L1",
+        "transaction_ref": "C-001",
+        "currency": "CAD",
+        "amount": "200.00",
+        "state": "posted",
+        "source_id": "F2"
+      },
+      {
+        "row_id": "L2",
+        "transaction_ref": "C-002",
+        "currency": "CAD",
+        "amount": "-50.00",
+        "state": "posted",
+        "source_id": "F2"
+      },
+      {
+        "row_id": "L3",
+        "transaction_ref": "U-001",
+        "currency": "USD",
+        "amount": "-20.00",
+        "state": "posted",
+        "source_id": "F2"
+      },
+      {
+        "row_id": "L4",
+        "transaction_ref": "C-001",
+        "currency": "CAD",
+        "amount": "200.00",
+        "state": "duplicate",
+        "source_id": "F4"
+      },
+      {
+        "row_id": "L5",
+        "transaction_ref": "C-003",
+        "currency": "CAD",
+        "amount": "40.00",
+        "state": "pending",
+        "source_id": "F4"
+      }
+    ],
+    "balances": [
+      {
+        "currency": "CAD",
+        "opening": "1000.00",
+        "net": "150.00",
+        "computed_close": "1150.00",
+        "reported_close": "1160.00",
+        "difference": "10.00",
+        "status": "variance",
+        "source_id": "F4"
+      },
+      {
+        "currency": "USD",
+        "opening": "200.00",
+        "net": "-20.00",
+        "computed_close": "180.00",
+        "reported_close": "180.00",
+        "difference": "0.00",
+        "status": "matched",
+        "source_id": "F4"
+      }
+    ],
+    "exceptions": [
+      {
+        "reference": "L4",
+        "reason": "Duplicate of C-001. Exclude from posted movement.",
+        "owner": "Bookkeeper",
+        "source_id": "F4"
+      },
+      {
+        "reference": "L5",
+        "reason": "Pending receipt. Exclude from posted movement.",
+        "owner": "Bookkeeper",
+        "source_id": "F4"
+      },
+      {
+        "reference": "CAD",
+        "reason": "CA$10 statement difference remains unexplained.",
+        "owner": "Bookkeeper",
+        "source_id": "F4"
+      }
+    ],
+    "actions": [
+      {
+        "owner": "Bookkeeper",
+        "action": "Check the CAD statement difference against the transaction IDs.",
+        "due_on": null,
+        "source_id": "F4"
+      }
+    ],
+    "upstream_ref": null
+  },
+  "next_action": "Investigate the CAD variance before approving the reconciliation.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

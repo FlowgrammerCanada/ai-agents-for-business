@@ -1,0 +1,8 @@
+Resume my Multi-Agent Operating Standard build using launch-agent and this guide folder.
+
+Generated project location or attached files:
+[PASTE THE FULL PROJECT PATH OR ATTACH THE CURRENT FILES]
+
+Read the build sheet, team records, LAUNCH.md, latest task/run state and test results. Preserve approved decisions and do not repeat the interview.
+
+Before launching anything, inspect existing worker IDs and outcomes. Reconcile incomplete or unknown work without duplicating actions. Tell me what is verified, what is still active or blocked and the next build step. Continue within the approved scope and remaining limits. Ask for a decision only if it changes scope, cost, access or an unresolved business requirement.

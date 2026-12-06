@@ -1,0 +1,9 @@
+Prepare my build for handoff and a short demo.
+
+Read the selected guide's outcome.md, VALIDATION.md and LAUNCH.md. Run the tests that are safe and authorized in my actual environment. Include an ordinary case, a relevant failure or missing-input case, and persistence/rerun checks. For a tracker, close/reopen and restore a backup. For a detector, check stale/duplicate signals and a blocked source. For a multi-agent team, check ownership, a failed handoff and stopping work. For call prep, check source accuracy, missing context and the Opening 60 Seconds.
+
+Do not lower the agreed acceptance bar to obtain a pass. Separate measured results from manual review, simulation and not-run tests. Fix in-scope failures within the agreed effort/cost limit; after three unsuccessful correction cycles stop and explain the blocker.
+
+Save the actual output, test evidence and a short STATUS.md. Complete LAUNCH.md with how to run, stop, recover, find the saved data and protect credentials. Record schedules as off unless I explicitly enabled and verified them. Preserve a backup and check it without overwriting live data.
+
+Read setup/DEMO.md in this guide folder. Help me prepare a three-minute demo using safe example data: business problem, input, output, proof, limitation and next improvement. Do not expose private records, send outreach, publish anything or upgrade the runtime. Tell me whether the build is working/tested, partially working, or planned/manual only.

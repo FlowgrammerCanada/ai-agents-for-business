@@ -1,0 +1,42 @@
+name: Broken step or bug in a guide
+description: A step, link or file in a guide does not work as written.
+title: "[Guide] "
+labels: ["guide"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping us fix a guide. Please do not paste API keys, passwords, customer data or private file paths."
+  - type: input
+    id: guide
+    attributes:
+      label: Which guide?
+      description: The guide title, or the folder path, for example guides/sales-agents/sales-pipeline-agent.
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Which file or step?
+      description: For example START-HERE.md, step 3, or a prompt file name.
+  - type: input
+    id: tool
+    attributes:
+      label: Which AI tool were you using?
+      description: For example Claude Code, Cursor, ChatGPT, Grok Bot, OpenClaw, Hermes.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did the guide say to do, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+      description: Include the wording of any error, without secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else that would help?

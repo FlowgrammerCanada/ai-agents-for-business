@@ -1,0 +1,53 @@
+{
+  "contract": "customer-success-support.v1",
+  "task_id": "SUP-PRACTICE-001",
+  "version": "v2",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "S3",
+      "locator": "practice/inputs.json · S3"
+    },
+    {
+      "id": "S4",
+      "locator": "practice/inputs.json · S4"
+    }
+  ],
+  "evidence_ids": [
+    "S3",
+    "S4"
+  ],
+  "details": {
+    "case_id": "SUP-01",
+    "account_ref": "A1",
+    "category": "onboarding",
+    "priority": "routine",
+    "disposition": "escalate",
+    "answer": "We guarantee that this is fixed today.",
+    "approved_points": [
+      {
+        "text": "Preview users do not see Templates.",
+        "source_id": "OLD"
+      }
+    ],
+    "escalation": {
+      "owner": "",
+      "reason": "The user is on Preview and needs an access decision.",
+      "evidence_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "customer_signal": "Onboarding instructions can be clearer about Pilot versus Preview.",
+    "reuse_ref": null
+  },
+  "next_action": "Onboarding owner checks access and reviews the acknowledgment.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

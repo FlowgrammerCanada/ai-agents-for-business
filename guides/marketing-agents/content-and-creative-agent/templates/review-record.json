@@ -1,0 +1,38 @@
+{
+  "task_id": "",
+  "version": "",
+  "channel": "",
+  "audience": "",
+  "sources": [],
+  "claims": [],
+  "held_phrases": [],
+  "angles": [],
+  "chosen_angle": "",
+  "copy": "",
+  "cta": {
+    "text": "",
+    "state": "pending",
+    "destination": null,
+    "source_id": null
+  },
+  "creative": {
+    "format": "",
+    "direction": "",
+    "on_asset_text": "",
+    "accessibility": "",
+    "asset": {
+      "state": "concept",
+      "reference": null,
+      "rights_source_id": null
+    }
+  },
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  },
+  "held_claim_checks": [],
+  "held_items": []
+}

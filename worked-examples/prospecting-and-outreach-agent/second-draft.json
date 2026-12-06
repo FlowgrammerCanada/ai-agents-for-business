@@ -1,0 +1,101 @@
+{
+  "task_id": "PS-PRACTICE-002",
+  "version": "v1",
+  "segment": "Community organizations",
+  "as_of": "2026-11-30",
+  "max_signal_age_days": 30,
+  "sources": [
+    {
+      "id": "R1",
+      "kind": "offer",
+      "account_id": null,
+      "date": "2026-11-25",
+      "locator": "practice/records.json · owner offer v1",
+      "excerpt": "A 30-minute Volunteer Orientation Review includes a written onboarding checklist."
+    },
+    {
+      "id": "R2",
+      "kind": "fit",
+      "account_id": "B1",
+      "date": "2026-11-25",
+      "locator": "practice/records.json · Community Repair Hub about note",
+      "excerpt": "Practice Community Repair Hub is an active community organization."
+    },
+    {
+      "id": "R3",
+      "kind": "signal",
+      "account_id": "B1",
+      "date": "2026-11-18",
+      "locator": "practice/records.json · Community Repair Hub notice",
+      "excerpt": "Practice Community Repair Hub announced a November volunteer intake drive."
+    },
+    {
+      "id": "R4",
+      "kind": "fit",
+      "account_id": "B2",
+      "date": "2026-11-25",
+      "locator": "practice/records.json · Neighbour Garden about note",
+      "excerpt": "Practice Neighbour Garden is an active community organization. No dated onboarding change is supplied."
+    }
+  ],
+  "accounts": [
+    {
+      "id": "B1",
+      "name": "Practice Community Repair Hub",
+      "buyer_role": "Volunteer coordinator",
+      "fit": "match",
+      "fit_source_ids": [
+        "R2"
+      ],
+      "signal_id": "R3",
+      "exclusion_id": null,
+      "priority": "prioritize",
+      "rationale": "Current volunteer intake drive.",
+      "next_step": "Owner reviews draft."
+    },
+    {
+      "id": "B2",
+      "name": "Practice Neighbour Garden",
+      "buyer_role": "Volunteer coordinator",
+      "fit": "match",
+      "fit_source_ids": [
+        "R4"
+      ],
+      "signal_id": null,
+      "exclusion_id": null,
+      "priority": "research",
+      "rationale": "No dated signal.",
+      "next_step": "Look for a dated intake notice."
+    }
+  ],
+  "held_phrases": [],
+  "outreach": {
+    "account_id": "B1",
+    "buyer_role": "Volunteer coordinator",
+    "signal_id": "R3",
+    "offer_source_ids": [
+      "R1"
+    ],
+    "subject": "Volunteer intake",
+    "body": "I saw the November volunteer intake drive at Practice Community Repair Hub.\n\nI offer a 30-minute Volunteer Orientation Review with a written onboarding checklist. Would you like to see a sample checklist?",
+    "cta": "Would you like to see a sample checklist?"
+  },
+  "next_step": "Owner reviews the new shortlist and draft.",
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  },
+  "research": {
+    "status": "completed",
+    "outcome": "qualified",
+    "checked_locations": [
+      "practice/records.json · Community Repair Hub about note",
+      "practice/records.json · Community Repair Hub notice",
+      "practice/records.json · Neighbour Garden about note"
+    ],
+    "issues": []
+  }
+}

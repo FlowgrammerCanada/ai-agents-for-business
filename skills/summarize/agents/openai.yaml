@@ -1,0 +1,3 @@
+display_name: Summarize
+short_description: Summarize, extract, transcribe, and analyze URLs, files, videos, podcasts, and slides.
+default_prompt: Use the summarize skill to summarize this source and return the key points, useful details, and recommended next actions.

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Normalized ${g.title} record",
+  "type": "object",
+  "required": [
+    "runId",
+    "recordId",
+    "evidenceId",
+    "source",
+    "collectedAt",
+    "rawRecordIndex",
+    "status"
+  ],
+  "properties": {
+    "runId": {
+      "type": "string"
+    },
+    "recordId": {
+      "type": "string"
+    },
+    "evidenceId": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "sourceUrlOrId",
+        "sourceType"
+      ],
+      "properties": {
+        "sourceUrlOrId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceType": {
+          "type": "string"
+        }
+      }
+    },
+    "collectedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rawRecordIndex": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "status": {
+      "enum": [
+        "observed",
+        "unknown",
+        "excluded",
+        "error"
+      ]
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "fieldPath",
+          "value",
+          "evidenceIds"
+        ],
+        "properties": {
+          "fieldPath": {
+            "type": "string"
+          },
+          "value": {},
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "classification": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidenceId",
+          "fieldPath",
+          "sourceUrlOrId",
+          "rawRecordIndex",
+          "collectedAt"
+        ],
+        "properties": {
+          "evidenceId": {
+            "type": "string"
+          },
+          "fieldPath": {
+            "type": "string"
+          },
+          "quoteOrValue": {},
+          "sourceUrlOrId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rawRecordIndex": {
+            "type": "integer"
+          },
+          "collectedAt": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

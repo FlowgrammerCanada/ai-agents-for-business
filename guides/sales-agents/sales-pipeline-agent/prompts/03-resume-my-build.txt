@@ -1,0 +1,8 @@
+Resume my build from saved files, not assumptions about chat history.
+
+Working project folder: [replace]
+Selected build-guide folder: [replace]
+
+Read SETUP-CHECK.md if present, build-sheet.json, agent.md, outcome.md, LAUNCH.md, the latest run/test records and NEXT-DIRECTIONS.md. Read the selected BUILD-GUIDE.md and its integration note. Ask for missing files if you cannot access them. Do not create a second project, reinstall skills or repeat questions already answered.
+
+Report what exists, what was actually tested and the next uncompleted step. Preserve existing data and approvals. Check for running work before launching another copy. Continue within the approved scope; ask before additional cost, access, external writes, schedules or upgrades. Leave failed, mocked and untested work labelled accurately.

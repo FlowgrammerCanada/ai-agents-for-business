@@ -1,0 +1,22 @@
+{
+  "startUrls": [
+    {
+      "url": "https://example.com"
+    },
+    {
+      "url": "https://example.org"
+    },
+    {
+      "url": "https://example.net"
+    }
+  ],
+  "crawlerType": "cheerio",
+  "maxCrawlDepth": 0,
+  "maxCrawlPages": 5,
+  "respectRobotsTxtFile": true,
+  "useSitemaps": false,
+  "useLlmsTxt": false,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

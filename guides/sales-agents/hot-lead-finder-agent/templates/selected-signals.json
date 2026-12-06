@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "status": "template_requires_attendee_selection",
+  "business_brief": "business-brief.md",
+  "combination_rule": "either",
+  "signals": [
+    {
+      "signal_id": "S01",
+      "name": "",
+      "customer_fit": [],
+      "geography": [],
+      "event_definition": "",
+      "why_offer_may_fit": "",
+      "required_evidence": [],
+      "source_ids": [],
+      "query_or_field_rules": [],
+      "exclusions": [],
+      "false_positive_examples": [],
+      "freshness_days": null,
+      "date_field_meaning": "",
+      "unknown_date_policy": "research_needed",
+      "material_change_rule": "",
+      "match_example": "",
+      "near_miss_example": ""
+    }
+  ],
+  "run": {
+    "mode": "on_demand",
+    "cadence": null,
+    "timezone": null,
+    "per_source_record_cap": null,
+    "maximum_cost": null,
+    "currency": null,
+    "alert_destination": "local_report",
+    "suppress_unchanged_events": true
+  }
+}

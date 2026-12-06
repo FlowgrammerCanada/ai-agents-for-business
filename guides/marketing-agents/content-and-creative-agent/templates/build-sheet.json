@@ -1,0 +1,126 @@
+{
+  "_schema": "openclaw.agent-build-sheet.v1",
+  "_note": "Build record for the owner and AI builder. The saved role uses its method and applicable approved scope with the current assignment.",
+  "problem": "",
+  "agent": {
+    "name": "creative-content",
+    "description": "",
+    "model": null,
+    "system_prompt": "",
+    "tools": [],
+    "skills": [],
+    "memory": null,
+    "method_location": null,
+    "reopen_instruction": null
+  },
+  "workspace": {
+    "path": null,
+    "packages": []
+  },
+  "outcome": {
+    "description": "",
+    "rubric": [
+      {
+        "criterion": "Inputs and scope",
+        "check": "CC-01"
+      },
+      {
+        "criterion": "Channel draft",
+        "check": "CC-02"
+      },
+      {
+        "criterion": "Creative brief",
+        "check": "CC-03"
+      },
+      {
+        "criterion": "Evidence and correction",
+        "check": "CC-04"
+      },
+      {
+        "criterion": "Review and repeat",
+        "check": "CC-05 and CC-06"
+      },
+      {
+        "criterion": "Owner fit",
+        "check": "CC-07"
+      }
+    ],
+    "max_iterations": null
+  },
+  "trigger": {
+    "type": "on-demand",
+    "schedule": null,
+    "timezone": null
+  },
+  "integrations": [],
+  "secrets": [],
+  "output": {
+    "format": null,
+    "destination": null,
+    "path": null,
+    "reviewer": null
+  },
+  "scope_approval": {
+    "status": "pending",
+    "approved_by": null,
+    "reference": null
+  },
+  "evals": {
+    "cases": [
+      {
+        "id": "first",
+        "task_id": null,
+        "request_location": null,
+        "expected_result": null,
+        "status": "pending"
+      },
+      {
+        "id": "repeat",
+        "task_id": null,
+        "request_location": null,
+        "expected_result": null,
+        "status": "pending"
+      }
+    ]
+  },
+  "versions": {
+    "v0": null,
+    "v1": null
+  },
+  "checkpoint": {
+    "stage": "scope",
+    "task_id": null,
+    "brief_version": null,
+    "links": {},
+    "next_owner": "builder",
+    "next_action": "Read back the scope and record the owner’s decision."
+  },
+  "scope": {
+    "read_locations": [],
+    "write_locations": [],
+    "permitted_actions": [],
+    "excluded_actions": [
+      "publish",
+      "send",
+      "spend",
+      "schedule"
+    ]
+  },
+  "intent": {
+    "business_goal": "",
+    "recurring_job": "",
+    "audience": "",
+    "channel": "",
+    "format": "",
+    "voice": "",
+    "constraints": []
+  },
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  }
+}

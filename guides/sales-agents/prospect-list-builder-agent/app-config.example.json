@@ -1,0 +1,70 @@
+{
+  "name": "Prospect List Builder",
+  "description": "Collect, qualify and export a small evidence-backed list of public business prospects.",
+  "activeActorId": "compass/crawler-google-places",
+  "allowedActorIds": [
+    "compass/crawler-google-places"
+  ],
+  "maxDatasetItems": 20,
+  "maxTotalChargeUsd": 0.5,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {
+      "field": "searchStringsArray",
+      "label": "searches",
+      "type": "arrayLength",
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "field": "maxCrawledPlacesPerSearch",
+      "label": "places per search",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 20
+    }
+  ],
+  "defaultInput": {
+    "searchStringsArray": [
+      "independent coffee shops"
+    ],
+    "locationQuery": "Toronto, Ontario, Canada",
+    "maxCrawledPlacesPerSearch": 5,
+    "language": "en",
+    "scrapePlaceDetailPage": false,
+    "scrapeContacts": false,
+    "scrapeSocialMediaProfiles": {
+      "facebooks": false,
+      "instagrams": false,
+      "youtubes": false,
+      "tiktoks": false,
+      "twitters": false
+    },
+    "maximumLeadsEnrichmentRecords": 0,
+    "verifyLeadsEnrichmentEmails": false,
+    "maxReviews": 0,
+    "scrapeReviewsPersonalData": false,
+    "maxImages": 0,
+    "includeWebResults": false,
+    "enableCompetitorAnalysis": false,
+    "maxCompetitorsToAnalyze": 0
+  },
+  "storage": {
+    "mode": "files",
+    "rawDirectory": "data/raw",
+    "normalizedDirectory": "data/normalized",
+    "analysisDirectory": "data/analysis",
+    "outputsDirectory": "outputs"
+  },
+  "features": {
+    "reviewScraping": false,
+    "contactEnrichment": false,
+    "websiteCrawling": false,
+    "database": false,
+    "crmWrite": false,
+    "outreachDrafting": false,
+    "outreachSending": false,
+    "scheduling": false
+  }
+}

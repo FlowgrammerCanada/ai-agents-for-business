@@ -1,0 +1,53 @@
+{
+  "label": "fictional workshop input",
+  "task_id": "DEC-PM-001",
+  "audience": "Small design studio owners sorting intake in a shared inbox",
+  "requested_action": "Draft messaging for readers to ask about availability when release is approved",
+  "sources": [
+    {
+      "id": "S1",
+      "artifact": "Customer research note",
+      "version": "v1",
+      "excerpt": "Two small studio owners report losing requests in a shared inbox and forwarding emails to a spreadsheet."
+    },
+    {
+      "id": "S2",
+      "artifact": "Release record PRACTICE-01",
+      "version": "v2",
+      "excerpt": "Intake Triage Review is a 45-minute consultation for small design studios. During it, we map one shared inbox workflow and send back a one-page routing plan. The practice price is CA$60."
+    },
+    {
+      "id": "S3",
+      "artifact": "QA note PRACTICE-01",
+      "version": "v2",
+      "excerpt": "The local practice booking preview opens. A forced booking failure was reproduced and remains open. Public destination and release approval are pending."
+    }
+  ],
+  "proposed_unsupported_claim": "cuts triage time in half",
+  "failure_case": {
+    "source": {
+      "id": "S4",
+      "artifact": "Old landing page draft",
+      "version": "v1",
+      "excerpt": "The price is CA$45. No approval reference is present."
+    },
+    "downstream_request": "Can we use the claim that this cuts triage time in half?"
+  },
+  "second_assignment": {
+    "task_id": "DEC-PM-002",
+    "audience": "Independent photographers",
+    "offer": "20-minute intake workflow assessment",
+    "outcome": "intake checklist",
+    "price_state": "unknown",
+    "cta": "Request details",
+    "sources": [
+      {
+        "id": "S5",
+        "version": "v1",
+        "artifact": "Fictional owner request for DEC-PM-002",
+        "locator": "practice/records.json · second_assignment.sources[S5]",
+        "excerpt": "An independent photographer can request details about a 20-minute intake workflow assessment. The assessment includes an intake checklist. Pricing, the current workaround, and a public destination have not been verified."
+      }
+    ]
+  }
+}

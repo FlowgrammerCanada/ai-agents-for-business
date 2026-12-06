@@ -1,0 +1,72 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "Reconcile two independent currency totals and route exceptions and business follow-ups.",
+    "recurring_job": "Prepare one reviewable reconciliation or operational queue with decisions that stay with the owner.",
+    "audience": "The fictional bookkeeper and responsible operations owners.",
+    "limits": [
+      "Move money or make purchases",
+      "Change bank or accounting records",
+      "File taxes or produce investment, audit or filing advice",
+      "Automatically release, schedule or send"
+    ],
+    "reviewer": "Fictional owner"
+  },
+  "agent": {
+    "name": "Finance and Operations Agent",
+    "route": "saved role file",
+    "location": "SAVED-ROLE.md",
+    "method_location": "skills/finance-operations/SKILL.md",
+    "reopen": "Open the role file and the second request in a fresh session."
+  },
+  "scope": {
+    "status": "approved",
+    "owner": "Fictional owner",
+    "reference": "DEMO-SCOPE",
+    "read": [
+      "requests/",
+      "sources/"
+    ],
+    "write": [
+      "results/"
+    ],
+    "allowed": [
+      "Read assigned evidence and save internal review drafts."
+    ],
+    "excluded": [
+      "Move money or make purchases",
+      "Change bank or accounting records",
+      "File taxes or produce investment, audit or filing advice",
+      "Automatically release, schedule or send"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": "FIN-PRACTICE-001",
+      "request": "requests/FIN-PRACTICE-001.md",
+      "expected": "CAD closes at 1150.00 and USD at 180.00, separately. Lina gets a follow-up with no spending commitment.",
+      "status": "untested"
+    },
+    {
+      "task_id": "FIN-PRACTICE-002",
+      "request": "requests/FIN-PRACTICE-002.md",
+      "expected": "Show owners, sequence and the stock-count blocker. Produce no money figure.",
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "access",
+    "task_id": "FIN-PRACTICE-001",
+    "version": null,
+    "artifacts": [],
+    "next_action": "Dispatch access stage with the current request and one approved source."
+  }
+}

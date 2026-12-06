@@ -1,0 +1,95 @@
+{
+  "task_id": "DEC-PM-001",
+  "brief_version": "v2",
+  "upstream_references": [
+    "PRACTICE-01"
+  ],
+  "audience": "Small design studio owners",
+  "positioning": "A short intake review for studio owners who need a clearer way to route requests from a shared inbox.",
+  "sources": [
+    {
+      "id": "S1",
+      "locator": "records.json · Customer research note v1"
+    },
+    {
+      "id": "S2",
+      "locator": "records.json · Release record PRACTICE-01 v2"
+    },
+    {
+      "id": "S3",
+      "locator": "records.json · QA note PRACTICE-01 v2"
+    },
+    {
+      "id": "S4",
+      "locator": "records.json · Old landing page draft v1"
+    }
+  ],
+  "claims_ledger": [
+    {
+      "id": "C1",
+      "state": "supported",
+      "text": "45-minute consultation",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C2",
+      "state": "supported",
+      "text": "one-page routing plan",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C3",
+      "state": "needs_evidence",
+      "text": "cuts triage time in half",
+      "source_ids": []
+    },
+    {
+      "id": "C4",
+      "state": "conflict",
+      "text": "CA$60",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "held_wording": [
+        "CA$60",
+        "CA$45"
+      ]
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reference": null,
+    "brief_version": null,
+    "scope": null,
+    "approved_claim_ids": [],
+    "approved_claims": [],
+    "approved_destinations": [],
+    "reviewer": null,
+    "reviewed_at": null,
+    "approved_asset_refs": []
+  },
+  "handoff": {
+    "status": "draft",
+    "brief_version": "v2",
+    "scope": null,
+    "claims": [],
+    "restricted_claim_ids": [
+      "C3",
+      "C4"
+    ],
+    "cta": {
+      "text": "Ask about availability",
+      "status": "pending",
+      "destination": null,
+      "reason": "Booking defect open. Public release pending."
+    },
+    "next_owner": "Workshop participant",
+    "next_action": "Review the revised brief and resolve the price conflict",
+    "task_id": "DEC-PM-001"
+  }
+}

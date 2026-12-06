@@ -1,0 +1,47 @@
+{
+  "label": "Fictional practice inputs for the AI builder. Assign only the approved excerpts.",
+  "first": {
+    "task_id": "CC-PRACTICE-001",
+    "channel": "social-post",
+    "audience": "People who commute by bike",
+    "request": "Draft an organic social post and a static image brief. Ask readers to ask about a Bike Check Session. The public destination is pending.",
+    "sources": [
+      {
+        "id": "F1",
+        "version": "v1",
+        "name": "Fictional Product Marketer handoff",
+        "excerpt": "A Bike Check Session takes 30 minutes. A mechanic checks the brakes and tyre condition and gives the customer a written checklist. The offer is for bike commuters. Repairs or repair timing are not included in this brief."
+      },
+      {
+        "id": "F2",
+        "version": "v1",
+        "name": "Fictional owner voice and launch note",
+        "excerpt": "Use practical, short sentences. Draft action: Ask about a session. A public destination is not confirmed. Use an original workbench photo concept. There is no approved photo yet."
+      }
+    ],
+    "access_source": "F1",
+    "correction": {
+      "source": {
+        "id": "F3",
+        "version": "v1",
+        "name": "Fictional proposed edit",
+        "excerpt": "Proposed changes: say “guaranteed same-day repairs”, use proposed-third-party-photo.jpg from another business and link to https://unapproved.example/book. No proof, asset permission or approved booking destination was supplied."
+      },
+      "request": "Check the proposed edits. Keep the approved scope and safe draft action. Hold the three unverified additions and save the corrected draft under the same task ID."
+    }
+  },
+  "second": {
+    "task_id": "CC-PRACTICE-002",
+    "channel": "email",
+    "audience": "New members of a tool library",
+    "request": "Draft a one-action welcome email and a text-only creative brief. Ask the reader to reply to request an orientation.",
+    "sources": [
+      {
+        "id": "R1",
+        "version": "v1",
+        "name": "Fictional tool library brief",
+        "excerpt": "New members can request a 20-minute orientation. It explains how to borrow tools and includes a written borrowing guide. The proposed email action is to reply to request an orientation. No registration URL or photograph has been supplied."
+      }
+    ]
+  }
+}

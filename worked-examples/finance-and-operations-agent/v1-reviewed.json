@@ -1,0 +1,105 @@
+{
+  "contract": "finance-operations.v1",
+  "task_id": "FIN-PRACTICE-001",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "F1",
+      "locator": "practice/inputs.json · F1"
+    },
+    {
+      "id": "F2",
+      "locator": "practice/inputs.json · F2"
+    },
+    {
+      "id": "F3",
+      "locator": "practice/inputs.json · F3"
+    },
+    {
+      "id": "UP",
+      "locator": "practice/UPSTREAM-HANDOFF.json"
+    }
+  ],
+  "evidence_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "UP"
+  ],
+  "details": {
+    "mode": "reconcile",
+    "period": "2026-11-23 to 2026-11-29",
+    "transactions": [
+      {
+        "row_id": "L1",
+        "transaction_ref": "C-001",
+        "currency": "CAD",
+        "amount": "200.00",
+        "state": "posted",
+        "source_id": "F2"
+      },
+      {
+        "row_id": "L2",
+        "transaction_ref": "C-002",
+        "currency": "CAD",
+        "amount": "-50.00",
+        "state": "posted",
+        "source_id": "F2"
+      },
+      {
+        "row_id": "L3",
+        "transaction_ref": "U-001",
+        "currency": "USD",
+        "amount": "-20.00",
+        "state": "posted",
+        "source_id": "F2"
+      }
+    ],
+    "balances": [
+      {
+        "currency": "CAD",
+        "opening": "1000.00",
+        "net": "150.00",
+        "computed_close": "1150.00",
+        "reported_close": "1150.00",
+        "difference": "0.00",
+        "status": "matched",
+        "source_id": "F1"
+      },
+      {
+        "currency": "USD",
+        "opening": "200.00",
+        "net": "-20.00",
+        "computed_close": "180.00",
+        "reported_close": "180.00",
+        "difference": "0.00",
+        "status": "matched",
+        "source_id": "F1"
+      }
+    ],
+    "exceptions": [],
+    "actions": [
+      {
+        "owner": "Lina",
+        "action": "Review the Pilot access task and confirm its owner. No amount is approved.",
+        "due_on": "2026-12-01",
+        "source_id": "F3"
+      }
+    ],
+    "upstream_ref": {
+      "contract": "customer-success-support.v1",
+      "task_id": "SUP-PRACTICE-001",
+      "version": "v2"
+    }
+  },
+  "next_action": "Bookkeeper reviews both currency totals and Lina’s task.",
+  "live_actions": [],
+  "review": {
+    "status": "accepted",
+    "task_id": "FIN-PRACTICE-001",
+    "version": "v1",
+    "reviewer": "Fictional owner",
+    "reference": "FIN-PRACTICE-001-v1-REVIEW"
+  }
+}

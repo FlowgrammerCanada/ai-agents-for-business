@@ -1,0 +1,75 @@
+{
+  "contract": "marketing-analyst.v1",
+  "task_id": "MKT-GATE-4-POSITIVE-COHORT",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "RATE-REGRESSION",
+      "locator": "practice/regressions/gate-4-positive-cohort.json"
+    }
+  ],
+  "evidence_ids": [
+    "RATE-REGRESSION"
+  ],
+  "details": {
+    "decision": "Check the current qualified inquiry rate against the fictional baseline.",
+    "metric": {
+      "name": "Qualified inquiry rate",
+      "numerator": "Eligible sessions with a verified qualified inquiry",
+      "denominator": "Unique eligible tagged sessions",
+      "channel": "Organic social",
+      "cohort": "Fictional workshop campaign",
+      "unit": "session",
+      "timezone": "America/Toronto",
+      "attribution": "Direct campaign-tag match on the originating eligible session"
+    },
+    "windows": [
+      {
+        "label": "baseline",
+        "start": "2026-10-26",
+        "end": "2026-11-08",
+        "closed": true,
+        "source_id": "RATE-REGRESSION",
+        "numerator": 1,
+        "denominator": 20,
+        "rate_pct": "5.00"
+      },
+      {
+        "label": "current",
+        "start": "2026-11-09",
+        "end": "2026-11-22",
+        "closed": true,
+        "source_id": "RATE-REGRESSION",
+        "numerator": 9,
+        "denominator": 150,
+        "rate_pct": "6.00"
+      }
+    ],
+    "comparison": {
+      "state": "comparable",
+      "delta_percentage_points": "1.00",
+      "reason": "Both windows are complete and use the same metric, eligibility and attribution rules."
+    },
+    "limitations": [
+      "Fictional aggregate counts for a checker regression test.",
+      "Both windows are complete and use the same metric, eligibility and attribution rules."
+    ],
+    "test_proposal": {
+      "owner": "Fictional analytics owner",
+      "change": "Check whether the traffic mix changed between the two windows.",
+      "success": "A reviewed source export resolves the data check.",
+      "kind": "data-check"
+    },
+    "asset_reference": null
+  },
+  "next_action": "Check whether the traffic mix changed between the two windows.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

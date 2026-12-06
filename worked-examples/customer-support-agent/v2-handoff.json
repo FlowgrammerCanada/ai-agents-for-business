@@ -1,0 +1,35 @@
+{
+  "contract": "customer-success-support.v1",
+  "task_id": "SUP-PRACTICE-001",
+  "version": "v2",
+  "status": "ready-for-review",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "pending",
+    "reference": null
+  },
+  "data": {
+    "case_id": "SUP-01",
+    "account_ref": "A1",
+    "category": "onboarding",
+    "priority": "routine",
+    "disposition": "escalate",
+    "answer": "I can see why the missing menu is confusing. We’ll check your pilot access before asking you to try any more steps.",
+    "approved_points": [
+      {
+        "text": "Preview users do not see Templates.",
+        "source_id": "S4"
+      }
+    ],
+    "escalation": {
+      "owner": "Onboarding owner",
+      "reason": "The user is on Preview and needs an access decision.",
+      "evidence_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "customer_signal": "Onboarding instructions can be clearer about Pilot versus Preview.",
+    "reuse_ref": null
+  }
+}

@@ -1,0 +1,29 @@
+`launch-agent` is installed or adapted, and I am ready to use it for this guide.
+
+I want to build: Competitor Intelligence Agent (Apify).
+
+The repo folder is:
+[PASTE FULL LOCAL PATH TO THE REPO FOLDER]
+
+This guide is the folder `guides/research-agents/competitor-intelligence-agent-apify/` inside the repo.
+
+After I confirm:
+
+- Open this guide's folder.
+- Read `BUILD-GUIDE.md` and every file it identifies as required.
+- Use the selected guide as the source of truth.
+- Use `shared/starter-app/` as the application shell unless this builder has a better native equivalent.
+- Ask the guide-specific questions iteratively, not as one giant form.
+- Do not assume I completed any preparation before starting.
+- If required information is missing, ask me.
+- Scope one useful on-demand v0 using one primary Actor path.
+- Show the run cap before any Actor execution.
+- Keep the Apify token in a server-side or local `.env`, never in chat or front-end code.
+- Build the Configure, Run History, and Results screens.
+- Preserve raw Actor records separately from AI conclusions.
+- Require evidence links for important findings.
+- Run the guide’s acceptance test with real data.
+- Grade the result against `outcome.md` and iterate up to three times.
+- Put scheduling, CRM writes, delivery automation, enrichment, sending, and publishing into `NEXT-DIRECTIONS.md` until v0 passes.
+
+Do not start by giving me a plan or asking every question at once. Open warmly, ask what I want from this build, and then let `launch-agent` drive it.

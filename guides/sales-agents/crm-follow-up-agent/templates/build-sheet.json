@@ -1,0 +1,60 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "",
+    "recurring_job": "",
+    "audience": "",
+    "limits": [],
+    "reviewer": null
+  },
+  "agent": {
+    "name": "CRM and Follow-Up Agent",
+    "route": null,
+    "location": null,
+    "method_location": null,
+    "reopen": null
+  },
+  "scope": {
+    "status": "pending",
+    "owner": null,
+    "reference": null,
+    "read": [],
+    "write": [],
+    "allowed": [],
+    "excluded": [
+      "Send messages",
+      "Merge or change live CRM records",
+      "Create tasks or schedules in live systems",
+      "Export unapproved contacts"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": null,
+      "request": null,
+      "expected": null,
+      "status": "untested"
+    },
+    {
+      "task_id": null,
+      "request": null,
+      "expected": null,
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "scope",
+    "task_id": null,
+    "version": null,
+    "artifacts": [],
+    "next_action": "Read back the scope."
+  }
+}

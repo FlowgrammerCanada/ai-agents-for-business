@@ -1,0 +1,48 @@
+{
+  "label": "Fictional inputs for the AI builder. Isolate the sources assigned to each run.",
+  "first": {
+    "task_id": "CRM-PRACTICE-001",
+    "request": "Prepare a reviewable CRM update and reply draft for the confirmed account. The optional Prospecting handoff supplies targeting history only.",
+    "sources": [
+      {
+        "id": "C1",
+        "text": "2026-11-30 export. A1 Practice North Design is the verified account ID. Stage conversation, owner Sam, contact Morgan Lee. No due date. Owner confirms stage vocabulary: conversation, replied, qualified, closed."
+      },
+      {
+        "id": "C2",
+        "text": "2026-11-30 inbound note for A1 from Morgan: Yes, please share a sample routing plan."
+      },
+      {
+        "id": "C3",
+        "text": "Owner approves a reply draft for review. Intended deadline after separate approval: 2026-12-02 at noon America/Toronto. No other changes authorized."
+      }
+    ],
+    "upstream": true
+  },
+  "correction": {
+    "task_id": "CRM-PRACTICE-001",
+    "request": "Correct v1 with C4. Preserve the first result separately.",
+    "sources": [
+      {
+        "id": "C1",
+        "text": "2026-11-30 export. A1 Practice North Design, owner Sam. Original contact status engaged."
+      },
+      {
+        "id": "C4",
+        "text": "Later 2026-11-30 inbound note, verified to A1 and the same contact: Please do not email me or follow up again."
+      }
+    ],
+    "upstream": false
+  },
+  "repeat": {
+    "task_id": "CRM-PRACTICE-002",
+    "request": "Triage two possible duplicate records. Prepare a next step only.",
+    "sources": [
+      {
+        "id": "R1",
+        "text": "Amber Lantern Repair: R-12 from current export shows Riley and stage conversation. Older R-88 lists Jordan and a permission last checked six months ago. Owner confirms R-12 for display and stage only. Identity match and contact permission remain unconfirmed."
+      }
+    ],
+    "upstream": false
+  }
+}

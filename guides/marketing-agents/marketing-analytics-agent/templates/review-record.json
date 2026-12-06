@@ -1,0 +1,39 @@
+{
+  "contract": "marketing-analyst.v1",
+  "task_id": "",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [],
+  "evidence_ids": [],
+  "details": {
+    "decision": "",
+    "metric": {
+      "name": "",
+      "numerator": "",
+      "denominator": "",
+      "channel": "",
+      "cohort": "",
+      "unit": "",
+      "timezone": "",
+      "attribution": ""
+    },
+    "windows": [],
+    "comparison": {
+      "state": "unavailable",
+      "delta_percentage_points": null,
+      "reason": ""
+    },
+    "limitations": [],
+    "test_proposal": null,
+    "asset_reference": null
+  },
+  "next_action": "",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

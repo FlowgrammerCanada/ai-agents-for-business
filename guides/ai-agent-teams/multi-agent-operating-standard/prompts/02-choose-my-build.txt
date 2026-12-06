@@ -1,0 +1,9 @@
+Help me choose one build. Read setup/START-HERE.md and setup/SKILLS-MAP.md from the guide folder I provided.
+
+Ask what I sell or do, which recurring task is frustrating me, and what result would help me this week. Reuse anything I already told you. Ask a small question cluster, then recommend one of these builds with a concrete example for my business:
+1. Multi-Agent Operating Standard
+2. Sales Pipeline Builder
+3. Hot Lead Finder
+4. Sales Call Prep Agent
+
+Check that my runtime can execute the recommended first version. Explain any manual-only limitation before I choose. Do not build all four or expand into a complete CRM. After I choose, open that build's START-HERE.md and tell me the exact build prompt to use, or begin it after I ask you to proceed.

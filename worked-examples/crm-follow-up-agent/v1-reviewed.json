@@ -1,0 +1,70 @@
+{
+  "contract": "crm-follow-up.v1",
+  "task_id": "CRM-PRACTICE-001",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "C1",
+      "locator": "practice/inputs.json · C1"
+    },
+    {
+      "id": "C2",
+      "locator": "practice/inputs.json · C2"
+    },
+    {
+      "id": "C3",
+      "locator": "practice/inputs.json · C3"
+    },
+    {
+      "id": "UP",
+      "locator": "practice/UPSTREAM-HANDOFF.json"
+    }
+  ],
+  "evidence_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "UP"
+  ],
+  "details": {
+    "account_id": "A1",
+    "account_name": "Practice North Design",
+    "contact_state": "engaged",
+    "stage": "replied",
+    "owner": "Sam",
+    "next_step": "Review the proposed reply and sample.",
+    "due_at": "2026-12-02T12:00:00-05:00",
+    "follow_up_state": "draft",
+    "draft": "Hi Morgan, thanks for asking. I can share a sample routing plan for you to look at. Would a PDF work for you?",
+    "prospecting_ref": {
+      "task_id": "PS-PRACTICE-001",
+      "version": "v1",
+      "account_id": "A1"
+    },
+    "proposed_changes": [
+      {
+        "field": "stage",
+        "previous": "conversation",
+        "proposed": "replied",
+        "source_id": "C2"
+      },
+      {
+        "field": "follow_up_due",
+        "previous": null,
+        "proposed": "2026-12-02T12:00:00-05:00",
+        "source_id": "C3"
+      }
+    ],
+    "hold_reason": null
+  },
+  "next_action": "Review the proposed changes and draft.",
+  "live_actions": [],
+  "review": {
+    "status": "accepted",
+    "task_id": "CRM-PRACTICE-001",
+    "version": "v1",
+    "reviewer": "Fictional owner",
+    "reference": "CRM-PRACTICE-001-v1-REVIEW"
+  }
+}

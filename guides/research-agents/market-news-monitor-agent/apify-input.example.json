@@ -1,0 +1,10 @@
+{
+  "queries": "AI agents market funding product launch regulation",
+  "maxPagesPerQuery": 1,
+  "countryCode": "ca",
+  "languageCode": "en",
+  "quickDateRange": "w1",
+  "aiOverview": false,
+  "includeUnfilteredResults": false,
+  "focusOnPaidAds": false
+}

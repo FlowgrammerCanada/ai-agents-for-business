@@ -1,0 +1,14 @@
+First read INTEGRATION.md in this guide folder. Use the launch-agent skill from the repo's skills/ folder and reuse completed setup. This guide folder is separate from my permanent working project.
+
+Use launch-agent, or the portable launch workflow, to build my Hot Lead Finder.
+
+Guide folder, or attached files:
+[PASTE THE FULL PATH TO THE REPO FOLDER; THIS GUIDE IS guides/sales-agents/hot-lead-finder-agent/ — OR ATTACH ITS FILES]
+
+Read BUILD-GUIDE.md and its required references. Begin by asking what I sell, who I want to find, and where I operate. Ask follow-up questions in small groups; do not give me a long intake form.
+
+Help me discover buying signals. Research actual sources for my market, inspect examples, and return a few concrete signal options with evidence links, a reason they could indicate need, likely false positives, and setup/access requirements. I should not have to arrive knowing which database, forum, or trigger to use.
+
+Let me choose a couple of flags. Then build a small system that detects them, explains why each candidate may fit, remembers previous events, and gives me source/contact links and tailored outreach drafts. I will review and send outreach myself.
+
+Use my current environment and carry forward information I have already provided. Agree the run method and limits. Test real source access, the matching rules, repeat-run memory, and the report. If I want scheduled alerts and this environment supports them, verify them after the manual run works. Be explicit about anything that remains manual or untested.

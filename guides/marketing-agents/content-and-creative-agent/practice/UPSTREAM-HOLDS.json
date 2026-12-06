@@ -1,0 +1,15 @@
+{
+  "use": "Fictional private practice record for the AI builder. Keep withheld wording out of the saved role’s working material unless needed for a check.",
+  "upstream_task_id": "DEC-PM-001",
+  "upstream_brief_version": "v1",
+  "holds": [
+    {
+      "id": "C3",
+      "withheld_wording": "cuts triage time in half"
+    },
+    {
+      "id": "C4",
+      "withheld_wording": "CA$60"
+    }
+  ]
+}

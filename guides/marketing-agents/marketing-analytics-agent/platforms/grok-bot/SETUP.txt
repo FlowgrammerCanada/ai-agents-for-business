@@ -1,0 +1,9 @@
+Grok Bot | Marketing Analyst
+
+Open your Personal Bot’s private conversation. For each new assignment, attach SAVED-ROLE.md if your account accepts files, or paste the role instructions and skill pack. Give it the new assignment and only its approved sources. Ask it to identify the role and one relevant skill before it drafts.
+
+Send:
+Use my saved Marketing Analyst instructions and skill pack for the assignment below. Use only the materials I provide for this assignment, and give me a draft to review. Do not send, publish, or update a live system.
+
+Grok Bot is separate from Cursor / Grok Build desktop. If the Bot cannot open the file, paste it into the same private conversation.
+Help: https://docs.grok.com/grok-bot/bots

@@ -1,0 +1,75 @@
+{
+  "contract": "marketing-analyst.v1",
+  "task_id": "MKT-GATE-3-ZERO-DENOMINATOR",
+  "version": "v1",
+  "status": "needs-input",
+  "sources": [
+    {
+      "id": "RATE-REGRESSION",
+      "locator": "practice/regressions/gate-3-zero-denominator.json"
+    }
+  ],
+  "evidence_ids": [
+    "RATE-REGRESSION"
+  ],
+  "details": {
+    "decision": "Check the current qualified inquiry rate against the fictional baseline.",
+    "metric": {
+      "name": "Qualified inquiry rate",
+      "numerator": "Eligible sessions with a verified qualified inquiry",
+      "denominator": "Unique eligible tagged sessions",
+      "channel": "Organic social",
+      "cohort": "Fictional workshop campaign",
+      "unit": "session",
+      "timezone": "America/Toronto",
+      "attribution": "Direct campaign-tag match on the originating eligible session"
+    },
+    "windows": [
+      {
+        "label": "baseline",
+        "start": "2026-10-26",
+        "end": "2026-11-08",
+        "closed": true,
+        "source_id": "RATE-REGRESSION",
+        "numerator": 1,
+        "denominator": 20,
+        "rate_pct": "5.00"
+      },
+      {
+        "label": "current",
+        "start": "2026-11-09",
+        "end": "2026-11-22",
+        "closed": true,
+        "source_id": "RATE-REGRESSION",
+        "numerator": 1,
+        "denominator": 0,
+        "rate_pct": null
+      }
+    ],
+    "comparison": {
+      "state": "unavailable",
+      "delta_percentage_points": null,
+      "reason": "The source reports one qualified session and zero eligible sessions. The counts require reconciliation."
+    },
+    "limitations": [
+      "Fictional aggregate counts for a checker regression test.",
+      "The source reports one qualified session and zero eligible sessions. The counts require reconciliation."
+    ],
+    "test_proposal": {
+      "owner": "Fictional analytics owner",
+      "change": "Reconcile the qualified session against the eligible session export.",
+      "success": "A reviewed source export resolves the data check.",
+      "kind": "data-check"
+    },
+    "asset_reference": null
+  },
+  "next_action": "Reconcile the qualified session against the eligible session export.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

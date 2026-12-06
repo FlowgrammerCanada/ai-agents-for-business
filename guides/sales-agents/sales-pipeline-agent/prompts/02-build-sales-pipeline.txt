@@ -1,0 +1,15 @@
+First read INTEGRATION.md in this guide folder. Use the launch-agent skill from the repo's skills/ folder and reuse completed setup. This guide folder is separate from my permanent working project.
+
+/launch-agent
+
+Use the Sales Pipeline Builder guide at [REPLACE WITH THE PATH TO THE REPO FOLDER; THIS GUIDE IS guides/sales-agents/sales-pipeline-agent/ — OR ATTACHED FILES]. Read START-HERE.md, BUILD-GUIDE.md and LAUNCH-AGENT-COMPANION.md, then the referenced specifications as needed.
+
+I want pipeline stages and a simple local tracker tailored to what I sell. Use the launch-agent skill and this guide together, in one conversation with one build sheet. Reuse information I already provided.
+
+Start by asking what I sell and how someone goes from first conversation to buying. Ask an open follow-up about a real sale before suggesting stages. Interview me a few questions at a time, not with a long form. Learn my offer, buyer, sales milestones, won/lost/not-now rules, follow-up needs and local working setup.
+
+Propose a small pipeline in my business language with clear entry/exit evidence. Let me approve it before implementation. Then build a usable local tracker with saved data, next actions and due dates, simple accurate totals, history, backup/restore and tested reopening instructions.
+
+Use a few examples I approve. Do not invent customer information. No paid CRM, public hosting, automatic outreach, new integrations or scheduled jobs by default. Ask before expanding scope.
+
+Run this guide's outcome and validation checks against the actual tracker. Show passed, failed and untested results, fix failures within the skill's iteration process, and hand over the permanent files and instructions. Do not stop at a generic plan, spreadsheet headers or a static board mockup.

@@ -1,0 +1,74 @@
+{
+  "tested_at": "2026-08-07T01:13:51.546Z",
+  "actor_id": "compass/crawler-google-places",
+  "run_id": "nWcngpxuoiamhhgFI",
+  "status": "SUCCEEDED",
+  "item_count": 3,
+  "maximum_charge_usd": 0.5,
+  "usage_total_usd": 0.0122,
+  "input": {
+    "searchStringsArray": [
+      "HVAC contractor"
+    ],
+    "locationQuery": "Toronto, Ontario, Canada",
+    "maxCrawledPlacesPerSearch": 3,
+    "language": "en",
+    "scrapePlaceDetailPage": false,
+    "scrapeContacts": false,
+    "scrapeSocialMediaProfiles": {
+      "facebooks": false,
+      "instagrams": false,
+      "youtubes": false,
+      "tiktoks": false,
+      "twitters": false
+    },
+    "maximumLeadsEnrichmentRecords": 0,
+    "verifyLeadsEnrichmentEmails": false,
+    "maxReviews": 0,
+    "scrapeReviewsPersonalData": false,
+    "maxImages": 0,
+    "includeWebResults": false,
+    "enableCompetitorAnalysis": false,
+    "maxCompetitorsToAnalyze": 0
+  },
+  "observed_fields": [
+    "additionalInfo",
+    "address",
+    "categories",
+    "categoryName",
+    "city",
+    "countryCode",
+    "description",
+    "permanentlyClosed",
+    "phone",
+    "placeId",
+    "postalCode",
+    "reviewsCount",
+    "scrapedAt",
+    "state",
+    "temporarilyClosed",
+    "title",
+    "totalScore",
+    "url",
+    "website"
+  ],
+  "prohibited_fields_observed": [],
+  "normalized_count": 3,
+  "score_totals": [
+    {
+      "prospect_id": "P001",
+      "total_score": 55,
+      "tier": "Medium"
+    },
+    {
+      "prospect_id": "P002",
+      "total_score": 55,
+      "tier": "Medium"
+    },
+    {
+      "prospect_id": "P003",
+      "total_score": 55,
+      "tier": "Medium"
+    }
+  ]
+}

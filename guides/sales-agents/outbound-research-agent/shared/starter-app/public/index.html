@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Growth Engine</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">AI Growth Engine</p>
+      <h1 id="app-name">AI Growth Engine</h1>
+      <p id="app-description">Collect evidence. Produce a useful decision. Automate later.</p>
+    </div>
+    <button id="token-test" class="secondary">Test Apify connection</button>
+  </header>
+
+  <main>
+    <section class="card configure">
+      <div class="section-heading">
+        <div>
+          <p class="step">01 · Configure</p>
+          <h2>Choose the evidence to collect</h2>
+        </div>
+        <span id="token-status" class="status neutral">Not tested</span>
+      </div>
+
+      <label for="actor-id">Actor</label>
+      <input id="actor-id" readonly>
+
+      <label for="actor-input">Actor input</label>
+      <textarea id="actor-input" rows="16" spellcheck="false"></textarea>
+
+      <div class="run-bar">
+        <div>
+          <strong id="cap-label">Run cap</strong>
+          <span id="cost-cap"></span>
+        </div>
+        <button id="run-button">Run growth engine</button>
+      </div>
+      <p class="hint">Your builder must replace this JSON editor with the selected guide’s business-friendly fields.</p>
+      <div id="run-message" class="message" hidden></div>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div>
+          <p class="step">02 · Run history</p>
+          <h2>What ran and what happened</h2>
+        </div>
+        <button id="refresh-runs" class="text-button">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Started</th><th>Status</th><th>Sources</th><th>Actor run</th><th>Result</th></tr></thead>
+          <tbody id="runs-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div>
+          <p class="step">03 · Results</p>
+          <h2>A decision-ready output with evidence</h2>
+        </div>
+        <div class="actions">
+          <button id="download-md" class="secondary" disabled>Markdown</button>
+          <button id="download-csv" class="secondary" disabled>Evidence CSV</button>
+        </div>
+      </div>
+      <div id="results-empty" class="empty">Run the engine or open a previous result.</div>
+      <div id="results" hidden>
+        <p id="summary" class="summary"></p>
+        <div id="warnings"></div>
+        <h3>Evidence</h3>
+        <ol id="evidence"></ol>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

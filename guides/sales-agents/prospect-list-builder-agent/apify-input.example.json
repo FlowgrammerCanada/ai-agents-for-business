@@ -1,0 +1,25 @@
+{
+  "searchStringsArray": [
+    "independent coffee shops"
+  ],
+  "locationQuery": "Toronto, Ontario, Canada",
+  "maxCrawledPlacesPerSearch": 5,
+  "language": "en",
+  "scrapePlaceDetailPage": false,
+  "scrapeContacts": false,
+  "scrapeSocialMediaProfiles": {
+    "facebooks": false,
+    "instagrams": false,
+    "youtubes": false,
+    "tiktoks": false,
+    "twitters": false
+  },
+  "maximumLeadsEnrichmentRecords": 0,
+  "verifyLeadsEnrichmentEmails": false,
+  "maxReviews": 0,
+  "scrapeReviewsPersonalData": false,
+  "maxImages": 0,
+  "includeWebResults": false,
+  "enableCompetitorAnalysis": false,
+  "maxCompetitorsToAnalyze": 0
+}

@@ -1,0 +1,40 @@
+name: New guide idea
+description: Suggest a new agent or build guide for this collection.
+title: "[Idea] "
+labels: ["guide-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: "Tell us about the job this agent would do. We may not take every idea. A new guide has to stand on its own, the way the current ones do."
+  - type: input
+    id: job
+    attributes:
+      label: What job would this agent do?
+      description: One or two sentences, in plain English, for a business owner.
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Who is it for?
+      description: For example a founder doing their own sales, or an operator who handles support.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would a first useful result look like?
+    validations:
+      required: true
+  - type: textarea
+    id: similar
+    attributes:
+      label: Is this close to an existing guide?
+      description: If you know of a similar guide in this repo, name it. If not, say so.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to help write it?
+      options:
+        - label: Yes, I can help draft or test this guide
+        - label: I am only suggesting the idea

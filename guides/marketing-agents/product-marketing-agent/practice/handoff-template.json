@@ -1,0 +1,36 @@
+{
+  "task_id": "",
+  "brief_version": "",
+  "upstream_references": [],
+  "audience": "",
+  "positioning": "",
+  "sources": [],
+  "claims_ledger": [],
+  "review": {
+    "status": "pending",
+    "reference": null,
+    "brief_version": null,
+    "scope": null,
+    "approved_claim_ids": [],
+    "approved_claims": [],
+    "approved_destinations": [],
+    "reviewer": null,
+    "reviewed_at": null,
+    "approved_asset_refs": []
+  },
+  "handoff": {
+    "status": "draft",
+    "brief_version": "",
+    "scope": null,
+    "claims": [],
+    "restricted_claim_ids": [],
+    "cta": {
+      "text": "",
+      "status": "pending",
+      "destination": null
+    },
+    "next_owner": "",
+    "next_action": "",
+    "task_id": ""
+  }
+}

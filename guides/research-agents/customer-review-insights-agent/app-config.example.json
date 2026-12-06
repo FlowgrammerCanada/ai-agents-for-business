@@ -1,0 +1,61 @@
+{
+  "name": "Customer Review Insights",
+  "description": "Bounded evidence-first ${g.noun} workflow.",
+  "activeActorId": "compass/google-maps-reviews-scraper",
+  "allowedActorIds": [
+    "compass/google-maps-reviews-scraper"
+  ],
+  "maxDatasetItems": 15,
+  "maxTotalChargeUsd": 0.25,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {
+      "field": "startUrls",
+      "label": "primary input",
+      "type": "arrayLength",
+      "minimum": 1,
+      "maximum": 5
+    },
+    {
+      "field": "maxReviews",
+      "label": "item cap",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5
+    }
+  ],
+  "disabledAddOns": [
+    "cookies",
+    "customHttpHeaders",
+    "privateUrls",
+    "enrichment",
+    "personalData",
+    "reviews",
+    "comments",
+    "stories",
+    "mentions",
+    "aiOverview",
+    "aiMode",
+    "thirdPartySearch",
+    "ads",
+    "emailVerification",
+    "crm",
+    "messaging",
+    "publishing"
+  ],
+  "defaultInput": {
+    "startUrls": [
+      {
+        "url": "https://www.google.com/maps/place/Example"
+      }
+    ],
+    "maxReviews": 5,
+    "reviewsSort": "newest",
+    "reviewsStartDate": "30 days",
+    "reviewsFilterString": "",
+    "language": "en",
+    "reviewsOrigin": "google",
+    "personalData": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "contract": "marketing-analyst.v1",
+  "task_id": "MKT-PRACTICE-002",
+  "version": "v1",
+  "status": "ready-for-review",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "pending",
+    "reference": null
+  },
+  "data": {
+    "decision": "Check whether this email cohort is ready for comparison.",
+    "metric": {
+      "name": "Orientation request rate",
+      "numerator": "Unique tracked recipients who reply asking for orientation",
+      "denominator": "Unique eligible recipients tracked",
+      "channel": "Email",
+      "cohort": "Tool library welcome email",
+      "unit": "recipient",
+      "timezone": "America/Toronto",
+      "attribution": "Direct reply within the approved seven-day window"
+    },
+    "windows": [
+      {
+        "label": "current",
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "closed": true,
+        "source_id": "R1",
+        "numerator": 0,
+        "denominator": 0,
+        "rate_pct": null
+      }
+    ],
+    "comparison": {
+      "state": "unavailable",
+      "delta_percentage_points": null,
+      "reason": "The included window has no eligible recipients and no baseline."
+    },
+    "limitations": [
+      "Zero eligible recipients yields no rate."
+    ],
+    "test_proposal": {
+      "owner": "Email owner",
+      "change": "Confirm the next eligible recipient export and tracking before a new readout.",
+      "success": "An observed nonempty denominator using the current metric definition.",
+      "kind": "data-check"
+    },
+    "asset_reference": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "label": "fictional internal reference output",
+  "task_id": "DEC-PM-001",
+  "upstream_references": [
+    "PRACTICE-01"
+  ],
+  "brief_version": "v1",
+  "status": "approved",
+  "scope": "internal_only",
+  "audience": "Small design studio owners",
+  "positioning_draft": "A short intake review for studio owners who need a clearer way to route requests from a shared inbox.",
+  "approval_reference": "PRACTICE-APPROVAL-001",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "45-minute consultation",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "one-page routing plan",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "approved_asset_refs": [],
+  "restricted_claim_ids": [
+    "C3",
+    "C4"
+  ],
+  "cta": {
+    "text": "Ask about availability",
+    "status": "pending",
+    "destination": null
+  },
+  "next_owner": "Workshop participant",
+  "next_action": "Open and review the internal content brief"
+}

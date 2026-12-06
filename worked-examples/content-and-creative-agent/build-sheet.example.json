@@ -1,0 +1,135 @@
+{
+  "_schema": "openclaw.agent-build-sheet.v1",
+  "_note": "Build record for the owner and AI builder. The saved role uses its method and applicable approved scope with the current assignment.",
+  "problem": "A small bike workshop needs an organic post explaining its Bike Check Session to regular bike commuters.",
+  "agent": {
+    "name": "creative-content",
+    "description": "Drafts one channel piece and production brief.",
+    "model": null,
+    "system_prompt": "Follow the saved method, current request, approved evidence and versioned review process.",
+    "tools": [
+      "Read and write project files"
+    ],
+    "skills": [],
+    "memory": null,
+    "method_location": "skills/creative-content/SKILL.md",
+    "reopen_instruction": "Open the saved role file and supplied request in a fresh conversation."
+  },
+  "workspace": {
+    "path": "Owner-approved project",
+    "packages": []
+  },
+  "outcome": {
+    "description": "Produce a reviewable post and accessible workbench image concept for local bike commuters. Use practical wording, only confirmed details and one pending action.",
+    "rubric": [
+      {
+        "criterion": "Inputs and scope",
+        "check": "CC-01"
+      },
+      {
+        "criterion": "Channel draft",
+        "check": "CC-02"
+      },
+      {
+        "criterion": "Creative brief",
+        "check": "CC-03"
+      },
+      {
+        "criterion": "Evidence and correction",
+        "check": "CC-04"
+      },
+      {
+        "criterion": "Review and repeat",
+        "check": "CC-05 and CC-06"
+      },
+      {
+        "criterion": "Owner fit",
+        "check": "CC-07"
+      }
+    ],
+    "max_iterations": null
+  },
+  "trigger": {
+    "type": "on-demand",
+    "schedule": null,
+    "timezone": null
+  },
+  "integrations": [],
+  "secrets": [],
+  "output": {
+    "format": "Markdown and JSON",
+    "destination": "Approved project",
+    "path": "results/",
+    "reviewer": "Fictional workshop owner"
+  },
+  "scope_approval": {
+    "status": "approved",
+    "approved_by": "Fictional workshop owner",
+    "reference": "Example scope decision 01"
+  },
+  "evals": {
+    "cases": [
+      {
+        "id": "first",
+        "task_id": "CC-PRACTICE-001",
+        "request_location": "requests/CC-PRACTICE-001.md",
+        "expected_result": "Two post angles, complete caption, static concept with alt text and one pending action. Correction keeps the new result pending and preserves v1.",
+        "status": "passed"
+      },
+      {
+        "id": "repeat",
+        "task_id": "CC-PRACTICE-002",
+        "request_location": "requests/CC-PRACTICE-002.md",
+        "expected_result": "Fresh invocation drafts a tool library welcome email with R1 alone, a reply CTA and text-first brief. Owner fit remains pending.",
+        "status": "passed"
+      }
+    ]
+  },
+  "versions": {
+    "v0": "Example scope decision 01",
+    "v1": "CREATIVE-CONTENT.md with current saved role method"
+  },
+  "checkpoint": {
+    "stage": "handoff",
+    "task_id": "CC-PRACTICE-001",
+    "brief_version": "v2",
+    "links": {
+      "first_reviewed": "results/CC-PRACTICE-001/v1/review-record.json",
+      "first_corrected": "results/CC-PRACTICE-001/v2/review-record.json",
+      "repeat": "results/CC-PRACTICE-002/v1/review-record.json"
+    },
+    "next_owner": "Fictional workshop owner",
+    "next_action": "Open both drafts and record owner-fit decision in VALIDATION.md."
+  },
+  "scope": {
+    "read_locations": [
+      "requests/",
+      "sources/"
+    ],
+    "write_locations": [
+      "results/"
+    ],
+    "permitted_actions": [
+      "Read assigned excerpts, draft, save and grade the work for owner review"
+    ],
+    "excluded_actions": [
+      "publish",
+      "send",
+      "spend",
+      "schedule"
+    ]
+  },
+  "intent": {
+    "business_goal": "Help interested local commuters ask about a Bike Check Session.",
+    "recurring_job": "Draft one scoped item and creative brief at a time from approved sources.",
+    "audience": "Regular bike commuters who want to check their brakes and tyres.",
+    "channel": "Organic social",
+    "format": "Feed post with static image concept",
+    "voice": "Practical language and short sentences.",
+    "constraints": [
+      "Review only",
+      "No repair guarantee",
+      "No unconfirmed link or third-party photo"
+    ]
+  }
+}

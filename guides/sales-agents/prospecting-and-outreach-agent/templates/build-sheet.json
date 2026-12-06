@@ -1,0 +1,113 @@
+{
+  "_schema": "openclaw.agent-build-sheet.v1",
+  "_note": "This is not runtime configuration. List a skill only if the selected tool actually loads it. The role can use the bundled guide directly.",
+  "problem": "",
+  "agent": {
+    "name": "prospecting-sales",
+    "description": "",
+    "model": null,
+    "system_prompt": "",
+    "tools": [],
+    "skills": [],
+    "memory": null,
+    "method_location": null,
+    "reopen_instruction": null
+  },
+  "workspace": {
+    "path": null,
+    "packages": []
+  },
+  "outcome": {
+    "description": "",
+    "rubric": [
+      {
+        "criterion": "Inputs and scope",
+        "check": "PS-01"
+      },
+      {
+        "criterion": "Organization evidence and fit",
+        "check": "PS-02"
+      },
+      {
+        "criterion": "Draft or hold",
+        "check": "PS-03"
+      },
+      {
+        "criterion": "Correction and review",
+        "check": "PS-04 and PS-05"
+      },
+      {
+        "criterion": "Reopen",
+        "check": "PS-06"
+      }
+    ],
+    "max_iterations": 3
+  },
+  "trigger": {
+    "type": "on-demand",
+    "schedule": null,
+    "timezone": null
+  },
+  "integrations": [],
+  "secrets": [],
+  "output": {
+    "format": null,
+    "destination": null,
+    "path": null,
+    "reviewer": null
+  },
+  "scope_approval": {
+    "status": "pending",
+    "approved_by": null,
+    "reference": null
+  },
+  "evals": {
+    "cases": [
+      {
+        "id": "first",
+        "task_id": null,
+        "request_location": null,
+        "expected_result": null,
+        "status": "pending"
+      },
+      {
+        "id": "repeat",
+        "task_id": null,
+        "request_location": null,
+        "expected_result": null,
+        "status": "pending"
+      }
+    ]
+  },
+  "versions": {
+    "v0": null,
+    "v1": null
+  },
+  "checkpoint": {
+    "stage": "scope",
+    "task_id": null,
+    "brief_version": null,
+    "links": {},
+    "next_owner": "builder",
+    "next_action": "Read back the scope and record your decision."
+  },
+  "scope": {
+    "read_locations": [],
+    "write_locations": [],
+    "permitted_actions": [],
+    "excluded_actions": [
+      "publish",
+      "send",
+      "spend",
+      "schedule"
+    ]
+  },
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  }
+}

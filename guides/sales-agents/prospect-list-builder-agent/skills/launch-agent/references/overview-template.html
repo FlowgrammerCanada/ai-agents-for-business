@@ -1,0 +1,209 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- OpenClaw Agent Overview Page Template -->
+<!-- Tokens: {{AGENT_NAME}} {{STATUS}} {{MODEL}} {{AGENT_ID}} {{WORKSPACE}} -->
+<!-- Status classes: status-planned status-building status-live status-grading -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{AGENT_NAME}} — Agent Overview</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --border: #30363d;
+    --text: #c9d1d9;
+    --dim: #8b949e;
+    --accent: #58a6ff;
+    --green: #3fb950;
+    --orange: #d2991d;
+    --red: #f85149;
+    --purple: #a371f7;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.5; }
+  .topbar {
+    background: var(--card); border-bottom: 1px solid var(--border);
+    padding: 16px 24px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .status-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .status-planned .status-dot { background: var(--dim); }
+  .status-building .status-dot { background: var(--orange); animation: pulse 1.5s infinite; }
+  .status-live .status-dot { background: var(--green); }
+  .status-grading .status-dot { background: var(--purple); }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+  .agent-name { font-size: 1.4em; font-weight: 600; }
+  .agent-meta { color: var(--dim); font-size: 0.85em; }
+  .container { max-width: 1100px; margin: 24px auto; padding: 0 24px; }
+  .pipeline {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px; margin-bottom: 24px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 16px;
+  }
+  .card.ghost { border-style: dashed; opacity: 0.5; }
+  .card-title { font-weight: 600; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+  .card-title .emoji { font-size: 1.2em; }
+  .card-detail { font-size: 0.85em; color: var(--dim); }
+  .card-detail .field { color: var(--accent); font-family: monospace; font-size: 0.8em; }
+  .section-title { font-size: 1.1em; font-weight: 600; margin: 24px 0 12px; color: var(--dim); text-transform: uppercase; letter-spacing: 0.05em; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border); font-size: 0.9em; }
+  th { color: var(--dim); font-weight: 500; }
+  .pass { color: var(--green); } .fail { color: var(--red); }
+  .version-rail {
+    display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px;
+  }
+  .version-tag {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 6px; padding: 8px 14px; font-size: 0.85em;
+  }
+  .version-tag.future { opacity: 0.6; border-style: dashed; }
+  .run-log-entry {
+    padding: 8px 12px; border-left: 3px solid var(--border); margin-bottom: 4px; font-size: 0.85em;
+  }
+  .run-log-entry.pass { border-left-color: var(--green); }
+  .run-log-entry.fail { border-left-color: var(--red); }
+  .run-log-entry.running { border-left-color: var(--orange); }
+  .id-link { color: var(--accent); text-decoration: none; font-family: monospace; font-size: 0.8em; }
+  .id-link:hover { text-decoration: underline; }
+  .credential-warning {
+    background: rgba(210, 153, 29, 0.1); border: 1px solid var(--orange);
+    border-radius: 6px; padding: 12px; margin: 16px 0; font-size: 0.85em;
+  }
+</style>
+</head>
+<body class="{{STATUS_CLASS}}">
+
+<div class="topbar">
+  <span class="status-dot"></span>
+  <span class="agent-name">{{AGENT_NAME}}</span>
+  <span class="agent-meta">{{STATUS_LABEL}}</span>
+  <span class="agent-meta">· {{MODEL}}</span>
+  {{#AGENT_ID}}<span class="agent-meta">· <code>{{AGENT_ID}}</code></span>{{/AGENT_ID}}
+</div>
+
+<div class="container">
+
+<!-- Pipeline -->
+<div class="pipeline">
+
+  <!-- Trigger -->
+  <div class="card {{TRIGGER_GHOST}}">
+    <div class="card-title"><span class="emoji">{{TRIGGER_EMOJI}}</span> Trigger</div>
+    <div class="card-detail">{{TRIGGER_TYPE}}: <span class="field">{{TRIGGER_DETAIL}}</span></div>
+    {{#NEXT_RUN}}<div class="card-detail">Next run: {{NEXT_RUN}}</div>{{/NEXT_RUN}}
+  </div>
+
+  <!-- Agent -->
+  <div class="card">
+    <div class="card-title"><span class="emoji">🤖</span> Agent</div>
+    <div class="card-detail">Model: <span class="field">{{MODEL}}</span></div>
+    <div class="card-detail">System: {{SYSTEM_SUMMARY}}</div>
+    <div class="card-detail">Never: {{NEVER_DOS}}</div>
+  </div>
+
+  <!-- Tools -->
+  <div class="card">
+    <div class="card-title"><span class="emoji">🛠️</span> Tools</div>
+    {{#TOOLS}}<div class="card-detail">{{.}}</div>{{/TOOLS}}
+    {{^TOOLS}}<div class="card-detail">Default toolset</div>{{/TOOLS}}
+  </div>
+
+  <!-- Workspace -->
+  <div class="card">
+    <div class="card-title"><span class="emoji">📦</span> Workspace</div>
+    <div class="card-detail">Base: <span class="field">{{WORKSPACE_PATH}}</span></div>
+    {{#PACKAGES}}<div class="card-detail">Packages: {{.}}</div>{{/PACKAGES}}
+  </div>
+
+  <!-- Integrations -->
+  <div class="card {{INTEGRATIONS_GHOST}}">
+    <div class="card-title"><span class="emoji">🔌</span> Integrations</div>
+    {{#INTEGRATIONS}}<div class="card-detail">{{.}}</div>{{/INTEGRATIONS}}
+    {{^INTEGRATIONS}}<div class="card-detail ghost">None — see v1</div>{{/INTEGRATIONS}}
+  </div>
+
+  <!-- Secrets -->
+  <div class="card {{SECRETS_GHOST}}">
+    <div class="card-title"><span class="emoji">🔐</span> Secrets</div>
+    {{#SECRETS}}<div class="card-detail">{{.}}</div>{{/SECRETS}}
+    {{^SECRETS}}<div class="card-detail ghost">None required</div>{{/SECRETS}}
+  </div>
+
+  <!-- Memory -->
+  <div class="card {{MEMORY_GHOST}}">
+    <div class="card-title"><span class="emoji">🧠</span> Memory</div>
+    {{#MEMORY}}<div class="card-detail">{{.}}</div>{{/MEMORY}}
+    {{^MEMORY}}<div class="card-detail ghost">Stateless — see v1</div>{{/MEMORY}}
+  </div>
+
+  <!-- Skills -->
+  <div class="card {{SKILLS_GHOST}}">
+    <div class="card-title"><span class="emoji">📄</span> Skills</div>
+    {{#SKILLS}}<div class="card-detail">{{.}}</div>{{/SKILLS}}
+    {{^SKILLS}}<div class="card-detail ghost">None — inline logic</div>{{/SKILLS}}
+  </div>
+
+  <!-- Output -->
+  <div class="card">
+    <div class="card-title"><span class="emoji">📤</span> Output</div>
+    <div class="card-detail">{{OUTPUT_DESCRIPTION}}</div>
+    <div class="card-detail">Destination: <span class="field">{{OUTPUT_DEST}}</span></div>
+  </div>
+
+</div>
+
+<!-- Outcome Rubric -->
+<div class="section-title">🎯 Outcome Rubric</div>
+<table>
+  <tr><th>#</th><th>Criterion</th><th>Check</th></tr>
+  {{#RUBRIC_ROWS}}
+  <tr><td>{{N}}</td><td>{{CRITERION}}</td><td>{{CHECK}}</td></tr>
+  {{/RUBRIC_ROWS}}
+</table>
+<div class="card-detail">Max iterations: {{MAX_ITERATIONS}}</div>
+
+<!-- Run Log -->
+<div class="section-title">▶️ Run Log</div>
+{{#RUN_LOG}}
+<div class="run-log-entry {{RESULT_CLASS}}">
+  <strong>{{SESSION_ID}}</strong> · {{TIMESTAMP}} · {{RESULT}} · {{NOTE}}
+</div>
+{{/RUN_LOG}}
+{{^RUN_LOG}}
+<div class="card-detail">No runs yet — launch to see results here</div>
+{{/RUN_LOG}}
+
+<!-- Evals -->
+<div class="section-title">🧪 Evals</div>
+{{#EVAL_CASES}}
+<div class="card-detail">Case {{N}}: {{DESCRIPTION}} — {{STATUS}}</div>
+{{/EVAL_CASES}}
+{{^EVAL_CASES}}
+<div class="card-detail">No eval cases saved yet</div>
+{{/EVAL_CASES}}
+
+<!-- Next Directions -->
+<div class="section-title">🗺️ Next Directions</div>
+<div class="version-rail">
+  {{#VERSIONS}}
+  <div class="version-tag {{FUTURE_CLASS}}">
+    <strong>{{VERSION}}</strong><br>
+    {{SUMMARY}}
+  </div>
+  {{/VERSIONS}}
+</div>
+
+{{#CREDENTIALS_NEEDED}}
+<div class="credential-warning">
+  ⚠️ Credentials needed: {{CREDENTIALS_NEEDED}}
+</div>
+{{/CREDENTIALS_NEEDED}}
+
+</div>
+</body>
+</html>

@@ -1,0 +1,2 @@
+company_name,domain,approved_urls,notes
+Example Company,https://example.com,https://example.com|https://example.com/about,Replace this row before running

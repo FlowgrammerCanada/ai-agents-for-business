@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/prospect-record.schema.json",
+  "title": "Evidence-Scored Prospect Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "prospect_id",
+    "raw_record_index",
+    "company_name",
+    "source",
+    "category",
+    "location",
+    "status",
+    "scores",
+    "total_score",
+    "tier",
+    "evidence",
+    "unknown_fields",
+    "collected_at"
+  ],
+  "properties": {
+    "run_id": { "type": "string", "minLength": 1 },
+    "prospect_id": { "type": "string", "minLength": 1 },
+    "raw_record_index": { "type": "integer", "minimum": 0 },
+    "company_name": { "type": "string", "minLength": 1 },
+    "place_id": { "type": ["string", "null"] },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "url"],
+      "properties": {
+        "type": { "const": "google_maps_place" },
+        "url": { "type": ["string", "null"], "format": "uri" }
+      }
+    },
+    "website": { "type": ["string", "null"], "format": "uri" },
+    "normalized_domain": { "type": ["string", "null"] },
+    "public_business_phone": { "type": ["string", "null"] },
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "all"],
+      "properties": {
+        "primary": { "type": ["string", "null"] },
+        "all": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["address", "city", "region", "postal_code", "country_code"],
+      "properties": {
+        "address": { "type": ["string", "null"] },
+        "city": { "type": ["string", "null"] },
+        "region": { "type": ["string", "null"] },
+        "postal_code": { "type": ["string", "null"] },
+        "country_code": { "type": ["string", "null"] }
+      }
+    },
+    "rating": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+    "review_count": { "type": ["integer", "null"], "minimum": 0 },
+    "description": { "type": ["string", "null"] },
+    "additional_info": { "type": ["object", "null"], "additionalProperties": true },
+    "closed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["temporarily", "permanently"],
+      "properties": {
+        "temporarily": { "type": ["boolean", "null"] },
+        "permanently": { "type": ["boolean", "null"] }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["qualified", "research", "excluded", "normalization_error"]
+    },
+    "exclusion": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "rule_id": { "type": "string" },
+        "reason": { "type": "string" },
+        "evidence_ids": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "duplicate_of": { "type": ["string", "null"] },
+    "scores": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rule_id", "dimension", "max_points", "points_awarded", "status", "evidence_ids", "rationale"],
+        "properties": {
+          "rule_id": { "type": "string", "minLength": 1 },
+          "dimension": {
+            "type": "string",
+            "enum": ["category_fit", "geography_fit", "offer_relevant_signal", "evidence_completeness", "public_reachability"]
+          },
+          "max_points": { "type": "number", "minimum": 0, "maximum": 100 },
+          "points_awarded": { "type": "number", "minimum": 0, "maximum": 100 },
+          "status": { "type": "string", "enum": ["supported", "not_supported", "unknown"] },
+          "evidence_ids": { "type": "array", "items": { "type": "string" } },
+          "rationale": { "type": "string" }
+        }
+      }
+    },
+    "total_score": { "type": "number", "minimum": 0, "maximum": 100 },
+    "tier": { "type": "string", "enum": ["High", "Medium", "Research", "Excluded", "Error"] },
+    "fit_rationale": { "type": ["string", "null"] },
+    "conversation_angle": { "type": ["string", "null"] },
+    "conversation_angle_evidence_ids": { "type": "array", "items": { "type": "string" } },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["evidence_id", "source_type", "source_url", "field_path", "observed_value", "collected_at", "raw_record_index"],
+        "properties": {
+          "evidence_id": { "type": "string", "minLength": 1 },
+          "source_type": { "const": "google_maps_place" },
+          "source_url": { "type": ["string", "null"], "format": "uri" },
+          "field_path": { "type": "string", "minLength": 1 },
+          "observed_value": { "type": ["string", "number", "boolean", "null"] },
+          "collected_at": { "type": "string", "format": "date-time" },
+          "raw_record_index": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "unknown_fields": { "type": "array", "items": { "type": "string" } },
+    "review_status": { "type": "string", "enum": ["unreviewed", "approved", "rejected", "needs_research"] },
+    "collected_at": { "type": "string", "format": "date-time" }
+  }
+}

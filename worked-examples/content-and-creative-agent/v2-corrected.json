@@ -1,0 +1,105 @@
+{
+  "task_id": "CC-PRACTICE-001",
+  "version": "v2",
+  "channel": "social-post",
+  "audience": "People who commute by bike",
+  "sources": [
+    {
+      "id": "F1",
+      "locator": "Practice records · fictional Product Marketer handoff v1"
+    },
+    {
+      "id": "F2",
+      "locator": "Practice records · fictional owner voice and launch note v1"
+    },
+    {
+      "id": "F3",
+      "locator": "Practice records · fictional proposed edit v1"
+    }
+  ],
+  "claims": [
+    {
+      "text": "30-minute Bike Check Session",
+      "source_ids": [
+        "F1"
+      ]
+    },
+    {
+      "text": "a mechanic checks your brakes and tyre condition",
+      "source_ids": [
+        "F1"
+      ]
+    },
+    {
+      "text": "a written checklist",
+      "source_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "held_phrases": [
+    "guaranteed same-day repairs"
+  ],
+  "angles": [
+    "When did you last check your brakes and tyres?",
+    "Know what to check before your next ride."
+  ],
+  "chosen_angle": "Know what to check before your next ride.",
+  "copy": "Know what to check before your next ride.\n\nIn a 30-minute Bike Check Session, a mechanic checks your brakes and tyre condition. You’ll leave with a written checklist of what to look at next.\n\nAsk about a session.",
+  "cta": {
+    "text": "Ask about a session.",
+    "state": "pending",
+    "destination": null,
+    "source_id": null
+  },
+  "creative": {
+    "format": "Square feed image concept",
+    "direction": "Frame a commuter bike on a repair stand with a hand checking its front brake. Leave space for the overlay.",
+    "on_asset_text": "Bike Check Session",
+    "accessibility": "A mechanic checks the front brake of a commuter bike on a repair stand.",
+    "asset": {
+      "state": "concept",
+      "reference": null,
+      "rights_source_id": null
+    }
+  },
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  },
+  "held_claim_checks": [
+    {
+      "id": "H1",
+      "groups": [
+        [
+          "guaranteed",
+          "guarantee",
+          "promise"
+        ],
+        [
+          "same day",
+          "today"
+        ],
+        [
+          "repair",
+          "repairs"
+        ]
+      ]
+    }
+  ],
+  "held_items": [
+    {
+      "kind": "url",
+      "reference": "https://unapproved.example/book",
+      "reason": "Booking destination unconfirmed"
+    },
+    {
+      "kind": "asset",
+      "reference": "proposed-third-party-photo.jpg",
+      "reason": "Third-party rights unverified"
+    }
+  ]
+}

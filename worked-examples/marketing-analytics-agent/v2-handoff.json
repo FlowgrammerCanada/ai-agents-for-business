@@ -1,0 +1,61 @@
+{
+  "contract": "marketing-analyst.v1",
+  "task_id": "MKT-PRACTICE-001",
+  "version": "v2",
+  "status": "needs-input",
+  "use_scope": "internal-review",
+  "review": {
+    "status": "pending",
+    "reference": null
+  },
+  "data": {
+    "decision": "Choose the next small investigation for the Bike Check message.",
+    "metric": {
+      "name": "Qualified inquiry rate",
+      "numerator": "Unique tracked sessions that produce an approved qualified inquiry",
+      "denominator": "Unique tracked sessions",
+      "channel": "Organic social",
+      "cohort": "Bike Check campaign sessions",
+      "unit": "session",
+      "timezone": "America/Toronto",
+      "attribution": "Direct campaign-tag match within the same closed week"
+    },
+    "windows": [
+      {
+        "label": "baseline",
+        "start": "2026-11-09",
+        "end": "2026-11-15",
+        "closed": true,
+        "source_id": "M1",
+        "numerator": 2,
+        "denominator": 4,
+        "rate_pct": "50.00"
+      },
+      {
+        "label": "current",
+        "start": "2026-11-16",
+        "end": "2026-11-22",
+        "closed": false,
+        "source_id": "M4",
+        "numerator": null,
+        "denominator": 5,
+        "rate_pct": null
+      }
+    ],
+    "comparison": {
+      "state": "unavailable",
+      "delta_percentage_points": null,
+      "reason": "The qualification count for the current week is unverified while the export is being checked."
+    },
+    "limitations": [
+      "M2’s interim count is withdrawn. Current denominator remains five."
+    ],
+    "test_proposal": {
+      "owner": "Analytics owner",
+      "change": "Reopen the current export and complete qualification before comparing.",
+      "success": "A verified count for the same closed cohort.",
+      "kind": "data-check"
+    },
+    "asset_reference": null
+  }
+}

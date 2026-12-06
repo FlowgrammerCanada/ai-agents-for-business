@@ -1,0 +1,25 @@
+{
+  "task_id": "",
+  "version": "",
+  "segment": "",
+  "as_of": "",
+  "max_signal_age_days": 30,
+  "sources": [],
+  "accounts": [],
+  "held_phrases": [],
+  "outreach": null,
+  "next_step": "",
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  },
+  "research": {
+    "status": "blocked",
+    "outcome": "undetermined",
+    "checked_locations": [],
+    "issues": []
+  }
+}

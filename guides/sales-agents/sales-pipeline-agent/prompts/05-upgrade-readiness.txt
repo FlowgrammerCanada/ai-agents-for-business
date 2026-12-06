@@ -1,0 +1,7 @@
+Help me assess the optional OpenClaw upgrade. Read UPGRADE-OPENCLAW.md.
+
+Do not upgrade, migrate, restart, repair, change channels or connect accounts yet. With read-only checks, identify my actual runtime version, installation method, active profile/host, workspace and relevant plugins. Do not print secrets. If this is not an OpenClaw installation, explain that this segment is optional and stop.
+
+Look up official release and update guidance for the exact proposed target. “2.0” is a label, not a version to assume. Explain benefit, compatibility gaps, backup coverage, downtime and recovery. Distinguish read-only checks from commands that change state.
+
+Save an upgrade readiness note in my permanent project with any unknowns. Present a specific plan and wait for my approval before taking any upgrade or restart action. If approved later, verify the backup before changing the runtime, then test the actual running version and my build before resuming any paused schedules.

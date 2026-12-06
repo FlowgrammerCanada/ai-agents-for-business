@@ -1,0 +1,84 @@
+{
+  "contract": "marketing-analyst.v1",
+  "task_id": "MKT-PRACTICE-001",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "M1",
+      "locator": "practice/inputs.json · M1"
+    },
+    {
+      "id": "M2",
+      "locator": "practice/inputs.json · M2"
+    },
+    {
+      "id": "M3",
+      "locator": "practice/inputs.json · M3"
+    }
+  ],
+  "evidence_ids": [
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "details": {
+    "decision": "Choose the next small investigation for the Bike Check message.",
+    "metric": {
+      "name": "Qualified inquiry rate",
+      "numerator": "Unique tracked sessions that produce an approved qualified inquiry",
+      "denominator": "Unique tracked sessions",
+      "channel": "Organic social",
+      "cohort": "Bike Check campaign sessions",
+      "unit": "session",
+      "timezone": "America/Toronto",
+      "attribution": "Direct campaign-tag match within the same closed week"
+    },
+    "windows": [
+      {
+        "label": "baseline",
+        "start": "2026-11-09",
+        "end": "2026-11-15",
+        "closed": true,
+        "source_id": "M1",
+        "numerator": 2,
+        "denominator": 4,
+        "rate_pct": "50.00"
+      },
+      {
+        "label": "current",
+        "start": "2026-11-16",
+        "end": "2026-11-22",
+        "closed": true,
+        "source_id": "M2",
+        "numerator": 3,
+        "denominator": 5,
+        "rate_pct": "60.00"
+      }
+    ],
+    "comparison": {
+      "state": "comparable",
+      "delta_percentage_points": "10.00",
+      "reason": "Equal closed weeks with the same source definition, campaign, unit and tagging."
+    },
+    "limitations": [
+      "Nine sessions across both windows. The result does not establish an effect of the creative."
+    ],
+    "test_proposal": {
+      "owner": "Campaign owner",
+      "change": "Compare two openings with the same CTA in the next approved test.",
+      "success": "Measure the same qualified inquiry rate after both cohorts close.",
+      "kind": "experiment"
+    },
+    "asset_reference": null
+  },
+  "next_action": "Owner reviews a proposed controlled test and the limited volume.",
+  "live_actions": [],
+  "review": {
+    "status": "accepted",
+    "task_id": "MKT-PRACTICE-001",
+    "version": "v1",
+    "reviewer": "Fictional owner",
+    "reference": "MKT-PRACTICE-001-v1-REVIEW"
+  }
+}

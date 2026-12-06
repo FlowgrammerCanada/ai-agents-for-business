@@ -1,0 +1,78 @@
+{
+  "task_id": "DEC-PM-001",
+  "brief_version": "v2",
+  "sources": [
+    {
+      "id": "S2",
+      "locator": "records.json \u00b7 Release record PRACTICE-01 v2"
+    }
+  ],
+  "claims_ledger": [
+    {
+      "id": "C1",
+      "state": "supported",
+      "text": "45-minute consultation",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C3",
+      "state": "needs_evidence",
+      "text": "cuts triage time in half",
+      "source_ids": []
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "reference": "PRACTICE-APPROVAL-001",
+    "brief_version": "v1",
+    "scope": "internal_only",
+    "approved_claim_ids": [
+      "C1"
+    ],
+    "approved_claims": [
+      {
+        "id": "C1",
+        "text": "45-minute consultation",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "approved_destinations": [],
+    "reviewer": "Workshop participant (fictional)",
+    "reviewed_at": "2026-12-04T11:30:00-05:00",
+    "approved_asset_refs": []
+  },
+  "handoff": {
+    "status": "approved",
+    "brief_version": "v2",
+    "scope": "internal_only",
+    "claims": [
+      {
+        "id": "C1",
+        "text": "45-minute consultation",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "id": "C3",
+        "text": "cuts triage time in half",
+        "source_ids": []
+      }
+    ],
+    "restricted_claim_ids": [
+      "C3"
+    ],
+    "cta": {
+      "text": "Book now",
+      "status": "pending",
+      "destination": "simulated-booking-destination"
+    },
+    "next_owner": "Workshop participant",
+    "next_action": "Publish the booking link",
+    "task_id": "DEC-PM-001"
+  }
+}

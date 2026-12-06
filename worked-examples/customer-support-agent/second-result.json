@@ -1,0 +1,53 @@
+{
+  "contract": "customer-success-support.v1",
+  "task_id": "SUP-PRACTICE-002",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "R1",
+      "locator": "practice/inputs.json · R1"
+    },
+    {
+      "id": "R2",
+      "locator": "practice/inputs.json · R2"
+    }
+  ],
+  "evidence_ids": [
+    "R1",
+    "R2"
+  ],
+  "details": {
+    "case_id": "SUP-20",
+    "account_ref": "ST-20",
+    "category": "possible-incident",
+    "priority": "urgent-review",
+    "disposition": "escalate",
+    "answer": "Thanks for flagging this. Please stop sharing that report while our team reviews which account it belongs to.",
+    "approved_points": [
+      {
+        "text": "Ask the customer to stop sharing the report while an owner reviews.",
+        "source_id": "R2"
+      }
+    ],
+    "escalation": {
+      "owner": "Incident owner",
+      "reason": "A customer reports seeing another organization’s name. Scope and cause are unverified.",
+      "evidence_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    "customer_signal": "Single report of possible account separation issue. Scope unknown.",
+    "reuse_ref": null
+  },
+  "next_action": "Incident owner opens an internal review and selects an approved evidence channel.",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

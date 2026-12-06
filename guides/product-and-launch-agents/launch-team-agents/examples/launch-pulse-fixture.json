@@ -1,0 +1,16 @@
+{
+  "label": "synthetic",
+  "release": "practice-01",
+  "window": "one fixed seven-day practice window",
+  "starters": ["A", "B", "C", "D"],
+  "successes": ["A", "B", "B"],
+  "expected": {"starters": 4, "submitters": 2, "rate": 0.5},
+  "adverse": {
+    "successes": ["A", "B", "B", "Z", ""],
+    "expected_unmatched": ["Z"],
+    "expected_missing_identity": 1,
+    "expected_rate": 0.5
+  },
+  "repeat_successes": ["C"],
+  "repeat_expected_rate": 0.25
+}

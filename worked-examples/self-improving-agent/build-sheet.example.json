@@ -1,0 +1,72 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "Keep missing metrics unavailable while preserving valid zero and ordinary calculations.",
+    "recurring_job": "Diagnose one observed failure, propose the smallest change, and compare matched test evidence for owner review.",
+    "audience": "The owner reviewing a small instruction change.",
+    "limits": [
+      "Edit live agent instructions or configuration",
+      "Change permissions or tool access",
+      "Alter tests to force a pass",
+      "Start any automatic improvement loop"
+    ],
+    "reviewer": "Fictional owner"
+  },
+  "agent": {
+    "name": "Self-Improvement Agent",
+    "route": "saved role file",
+    "location": "SAVED-ROLE.md",
+    "method_location": "skills/self-improvement/SKILL.md",
+    "reopen": "Open the role file and the second request in a fresh session."
+  },
+  "scope": {
+    "status": "approved",
+    "owner": "Fictional owner",
+    "reference": "DEMO-SCOPE",
+    "read": [
+      "requests/",
+      "sources/"
+    ],
+    "write": [
+      "results/"
+    ],
+    "allowed": [
+      "Read assigned evidence and save internal review drafts."
+    ],
+    "excluded": [
+      "Edit live agent instructions or configuration",
+      "Change permissions or tool access",
+      "Alter tests to force a pass",
+      "Start any automatic improvement loop"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": "IMP-PRACTICE-001",
+      "request": "requests/IMP-PRACTICE-001.md",
+      "expected": "E1 improves. E2 and E3 stay correct. Flag the remaining risk for valid zeros and keep the change a proposal.",
+      "status": "untested"
+    },
+    {
+      "task_id": "IMP-PRACTICE-002",
+      "request": "requests/IMP-PRACTICE-002.md",
+      "expected": "Save a focused proposal and mark candidate evidence missing. No invented score or pass claim.",
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "access",
+    "task_id": "IMP-PRACTICE-001",
+    "version": null,
+    "artifacts": [],
+    "next_action": "Dispatch access stage with the current request and one approved source."
+  }
+}

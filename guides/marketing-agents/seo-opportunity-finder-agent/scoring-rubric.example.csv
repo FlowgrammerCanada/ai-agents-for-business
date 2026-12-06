@@ -1,0 +1,7 @@
+rule_id,component,max_points,required_evidence,unknown_behavior
+R1,commercial_relevance,25,question intent,0 and Unknown
+R2,target_absence,20,target detection record,0 and Unknown
+R3,competitor_evidence,20,cited evidence IDs,0 and Unknown
+R4,evidence_strength,15,citation URLs,0 and Unknown
+R5,format_opportunity,10,format observations,0 and Unknown
+R6,effort_readiness,10,approved proof/input,0 and Unknown

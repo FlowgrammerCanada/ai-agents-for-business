@@ -1,0 +1,26 @@
+{
+  "name": "SEO Opportunity Finder",
+  "description": "Bounded competitor-content crawl producing ten evidence-backed opportunities and one brief.",
+  "activeActorId": "apify/website-content-crawler",
+  "allowedActorIds": ["apify/website-content-crawler"],
+  "maxDatasetItems": 100,
+  "maxTotalChargeUsd": 0.5,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {"field": "startUrls", "label": "competitor URLs", "type": "arrayLength", "minimum": 1, "maximum": 3},
+    {"field": "maxCrawlPages", "label": "crawled pages", "type": "number", "minimum": 1, "maximum": 100},
+    {"field": "maxCrawlDepth", "label": "crawl depth", "type": "number", "minimum": 0, "maximum": 1}
+  ],
+  "disabledAddOns": ["cookies", "customHttpHeaders", "privateUrls", "sitemaps", "llmsTxt", "database", "keywordData", "analytics", "publishing"],
+  "defaultInput": {
+    "startUrls": [{"url": "https://example.com"}],
+    "crawlerType": "playwright:adaptive",
+    "maxCrawlDepth": 1,
+    "maxCrawlPages": 5,
+    "respectRobotsTxtFile": true,
+    "useSitemaps": false,
+    "useLlmsTxt": false,
+    "proxyConfiguration": {"useApifyProxy": true}
+  }
+}

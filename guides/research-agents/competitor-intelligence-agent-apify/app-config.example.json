@@ -1,0 +1,66 @@
+{
+  "name": "Competitor Intelligence",
+  "description": "Bounded evidence-first ${g.noun} workflow.",
+  "activeActorId": "apify/website-content-crawler",
+  "allowedActorIds": [
+    "apify/website-content-crawler"
+  ],
+  "maxDatasetItems": 15,
+  "maxTotalChargeUsd": 0.25,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {
+      "field": "startUrls",
+      "label": "primary input",
+      "type": "arrayLength",
+      "minimum": 1,
+      "maximum": 5
+    },
+    {
+      "field": "maxCrawlPages",
+      "label": "item cap",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5
+    }
+  ],
+  "disabledAddOns": [
+    "cookies",
+    "customHttpHeaders",
+    "privateUrls",
+    "enrichment",
+    "personalData",
+    "reviews",
+    "comments",
+    "stories",
+    "mentions",
+    "aiOverview",
+    "aiMode",
+    "thirdPartySearch",
+    "ads",
+    "emailVerification",
+    "crm",
+    "messaging",
+    "publishing"
+  ],
+  "defaultInput": {
+    "startUrls": [
+      {
+        "url": "https://example.com"
+      },
+      {
+        "url": "https://example.com/pricing"
+      }
+    ],
+    "crawlerType": "playwright:adaptive",
+    "maxCrawlDepth": 0,
+    "maxCrawlPages": 5,
+    "respectRobotsTxtFile": true,
+    "useSitemaps": false,
+    "useLlmsTxt": false,
+    "proxyConfiguration": {
+      "useApifyProxy": true
+    }
+  }
+}

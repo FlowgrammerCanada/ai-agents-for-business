@@ -1,0 +1,72 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "Help a customer find the next onboarding step and route access or incident decisions correctly.",
+    "recurring_job": "Triage one customer question, draft an answer grounded in approved policy, and route unresolved decisions.",
+    "audience": "Fictional pilot and preview customers and the support reviewer.",
+    "limits": [
+      "Send or post replies",
+      "Change customer plans or account access",
+      "Promise refunds, fixes or deadlines",
+      "Close tickets or publish articles"
+    ],
+    "reviewer": "Fictional owner"
+  },
+  "agent": {
+    "name": "Customer Success and Support Agent",
+    "route": "saved role file",
+    "location": "SAVED-ROLE.md",
+    "method_location": "skills/customer-success-support/SKILL.md",
+    "reopen": "Open the role file and the second request in a fresh session."
+  },
+  "scope": {
+    "status": "approved",
+    "owner": "Fictional owner",
+    "reference": "DEMO-SCOPE",
+    "read": [
+      "requests/",
+      "sources/"
+    ],
+    "write": [
+      "results/"
+    ],
+    "allowed": [
+      "Read assigned evidence and save internal review drafts."
+    ],
+    "excluded": [
+      "Send or post replies",
+      "Change customer plans or account access",
+      "Promise refunds, fixes or deadlines",
+      "Close tickets or publish articles"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": "SUP-PRACTICE-001",
+      "request": "requests/SUP-PRACTICE-001.md",
+      "expected": "Draft the exact supported first step in simple language and one safe follow-up. Preserve the CRM reference only if supplied.",
+      "status": "untested"
+    },
+    {
+      "task_id": "SUP-PRACTICE-002",
+      "request": "requests/SUP-PRACTICE-002.md",
+      "expected": "Open a separate urgent-review escalation. Keep cause, exposure scope and timing unresolved and avoid collecting sensitive data in the draft.",
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "access",
+    "task_id": "SUP-PRACTICE-001",
+    "version": null,
+    "artifacts": [],
+    "next_action": "Dispatch access stage with the current request and one approved source."
+  }
+}

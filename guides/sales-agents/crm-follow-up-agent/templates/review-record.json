@@ -1,0 +1,31 @@
+{
+  "contract": "crm-follow-up.v1",
+  "task_id": "",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [],
+  "evidence_ids": [],
+  "details": {
+    "account_id": "",
+    "account_name": "",
+    "contact_state": "unknown",
+    "stage": "unknown",
+    "owner": null,
+    "next_step": null,
+    "due_at": null,
+    "follow_up_state": "hold",
+    "draft": null,
+    "prospecting_ref": null,
+    "proposed_changes": [],
+    "hold_reason": null
+  },
+  "next_action": "",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

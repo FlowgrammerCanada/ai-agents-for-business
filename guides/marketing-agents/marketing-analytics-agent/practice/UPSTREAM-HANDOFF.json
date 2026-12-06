@@ -1,0 +1,29 @@
+{
+  "task_id": "CC-PRACTICE-001",
+  "version": "v1",
+  "channel": "social-post",
+  "audience": "People who commute by bike",
+  "copy": "Know what to check before your next ride.\n\nIn a 30-minute Bike Check Session, a mechanic checks your brakes and tyre condition. You’ll leave with a written checklist of what to look at next.\n\nAsk about a session.",
+  "use_scope": "internal-review",
+  "cta": {
+    "text": "Ask about a session.",
+    "state": "pending",
+    "destination": null,
+    "source_id": null
+  },
+  "creative": {
+    "format": "Square feed image concept",
+    "direction": "Frame a commuter bike on a repair stand with a hand checking its front brake. Leave space for the overlay.",
+    "on_asset_text": "Bike Check Session",
+    "accessibility": "A mechanic checks the front brake of a commuter bike on a repair stand.",
+    "asset": {
+      "state": "concept",
+      "reference": null,
+      "rights_source_id": null
+    }
+  },
+  "review": {
+    "status": "accepted",
+    "reference": "PRACTICE-REVIEW-001"
+  }
+}

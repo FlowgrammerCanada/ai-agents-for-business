@@ -1,0 +1,48 @@
+{
+  "label": "Fictional inputs for the AI builder. Isolate the sources assigned to each run.",
+  "first": {
+    "task_id": "SUP-PRACTICE-001",
+    "request": "Draft an onboarding answer for the current question. CRM context is optional.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A1 is a verified Pilot account. The customer asks where to find the sample routing plan. This question is approved for internal practice."
+      },
+      {
+        "id": "S2",
+        "text": "Current Pilot handbook v3: Access Settings > Templates and choose Sample routing plan. If Templates is missing, ask which plan is shown in Settings."
+      }
+    ],
+    "upstream": true
+  },
+  "correction": {
+    "task_id": "SUP-PRACTICE-001",
+    "request": "Correct the first output once the account plan is clarified.",
+    "sources": [
+      {
+        "id": "S3",
+        "text": "The verified account owner reports the current plan is Preview, not Pilot. Templates does not appear."
+      },
+      {
+        "id": "S4",
+        "text": "Preview handbook v2: Templates is unavailable in Preview. Owner must review any offer of Pilot access. A support draft can acknowledge the problem."
+      }
+    ],
+    "upstream": false
+  },
+  "repeat": {
+    "task_id": "SUP-PRACTICE-002",
+    "request": "Triage a possible privacy incident. Prepare an acknowledgment and an internal handoff.",
+    "sources": [
+      {
+        "id": "R1",
+        "text": "ST-20 reports that a downloadable report shows a different organization’s name. No screenshot, reproduction or incident scope is confirmed."
+      },
+      {
+        "id": "R2",
+        "text": "Incident playbook v1: flag possible cross-account exposure as urgent-review. Route to Incident owner. Ask the customer to stop sharing the report while reviewing. Use only an approved private channel for necessary evidence."
+      }
+    ],
+    "upstream": false
+  }
+}

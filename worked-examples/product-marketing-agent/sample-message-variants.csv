@@ -1,0 +1,3 @@
+variant_id,headline,supporting_line,customer_trigger,source_ids,surface,hypothesis,cta,cta_state,review_status
+A,A routing plan for your studio's shared inbox,A 45-minute consultation to map one shared inbox workflow and get a one-page routing plan.,Requests spread across inbox and spreadsheet,S1|S2,Internal landing-page outline,The tangible deliverable is easier to explain,Ask about availability,pending,draft
+B,Still moving intake requests from email to a spreadsheet?,A 45-minute consultation to map one shared inbox workflow and get a one-page routing plan.,Requests spread across inbox and spreadsheet,S1|S2,Internal landing-page outline,The familiar workaround makes the offer more relevant,Ask about availability,pending,draft

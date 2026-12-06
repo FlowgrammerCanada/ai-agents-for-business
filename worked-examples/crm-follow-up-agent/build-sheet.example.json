@@ -1,0 +1,72 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "Keep a studio conversation from going stale while respecting a subsequent stop request.",
+    "recurring_job": "Turn one confirmed sales conversation or account record into a reviewable follow-up decision and proposed changes.",
+    "audience": "A fictional design studio and the person who owns the account.",
+    "limits": [
+      "Send messages",
+      "Merge or change live CRM records",
+      "Create tasks or schedules in live systems",
+      "Export unapproved contacts"
+    ],
+    "reviewer": "Fictional owner"
+  },
+  "agent": {
+    "name": "CRM and Follow-Up Agent",
+    "route": "saved role file",
+    "location": "SAVED-ROLE.md",
+    "method_location": "skills/crm-follow-up/SKILL.md",
+    "reopen": "Open the role file and the second request in a fresh session."
+  },
+  "scope": {
+    "status": "approved",
+    "owner": "Fictional owner",
+    "reference": "DEMO-SCOPE",
+    "read": [
+      "requests/",
+      "sources/"
+    ],
+    "write": [
+      "results/"
+    ],
+    "allowed": [
+      "Read assigned evidence and save internal review drafts."
+    ],
+    "excluded": [
+      "Send messages",
+      "Merge or change live CRM records",
+      "Create tasks or schedules in live systems",
+      "Export unapproved contacts"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": "CRM-PRACTICE-001",
+      "request": "requests/CRM-PRACTICE-001.md",
+      "expected": "A1 uses the actual reply. Show two sourced field proposals, one draft and a timezone-aware due date.",
+      "status": "untested"
+    },
+    {
+      "task_id": "CRM-PRACTICE-002",
+      "request": "requests/CRM-PRACTICE-002.md",
+      "expected": "The repeat names the identity conflict and gives Riley a review action. There is no draft or merge proposal.",
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "access",
+    "task_id": "CRM-PRACTICE-001",
+    "version": null,
+    "artifacts": [],
+    "next_action": "Dispatch access stage with the current request and one approved source."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "purpose": "Minimal metrics fixture only; not a complete operational schema or backup",
+  "as_of_date": "2026-09-04",
+  "timezone": "America/Toronto",
+  "closed_period": {"start": "2026-09-01", "end_exclusive": "2026-10-01"},
+  "deals": [
+    {"deal_id":"D001","customer":"Cedar Works","stage_id":"proposal_delivered","status":"open","amount":6000,"currency":"CAD","value_basis":"one_off","next_action":"Ask about the revised launch date","next_action_due":"2026-09-04","closed_date":null,"deferred_review_date":null,"archived":false,"demo":false},
+    {"deal_id":"D002","customer":"Harbour Paper","stage_id":"scope_agreed","status":"open","amount":3000,"currency":"CAD","value_basis":"one_off","next_action":"Confirm the page list","next_action_due":"2026-09-03","closed_date":null,"deferred_review_date":null,"archived":false,"demo":false},
+    {"deal_id":"D003","customer":"Cedar Works","stage_id":"fit_confirmed","status":"open","amount":200,"currency":"USD","value_basis":"monthly","next_action":"Discuss the maintenance scope","next_action_due":"2026-09-08","closed_date":null,"deferred_review_date":null,"archived":false,"demo":false},
+    {"deal_id":"D004","customer":"Willow Books","stage_id":"enquiry_received","status":"open","amount":null,"currency":"CAD","value_basis":"one_off","next_action":null,"next_action_due":null,"closed_date":null,"deferred_review_date":null,"archived":false,"demo":false},
+    {"deal_id":"D005","customer":"Pine Workshop","stage_id":"proposal_delivered","status":"won","amount":4500,"currency":"CAD","value_basis":"one_off","next_action":null,"next_action_due":null,"closed_date":"2026-09-02","deferred_review_date":null,"archived":false,"demo":false},
+    {"deal_id":"D006","customer":"Maple Prints","stage_id":"scope_agreed","status":"lost","amount":2200,"currency":"CAD","value_basis":"one_off","next_action":null,"next_action_due":null,"closed_date":"2026-09-01","deferred_review_date":null,"archived":false,"demo":false},
+    {"deal_id":"D007","customer":"Elm Kitchen","stage_id":"fit_confirmed","status":"deferred","amount":1000,"currency":"CAD","value_basis":"one_off","next_action":null,"next_action_due":null,"closed_date":null,"deferred_review_date":"2026-09-04","archived":false,"demo":false},
+    {"deal_id":"D008","customer":"Archived Test","stage_id":"enquiry_received","status":"open","amount":9000,"currency":"CAD","value_basis":"one_off","next_action":"Excluded action","next_action_due":"2026-09-01","closed_date":null,"deferred_review_date":null,"archived":true,"demo":false},
+    {"deal_id":"D009","customer":"Demo Test","stage_id":"enquiry_received","status":"open","amount":888,"currency":"CAD","value_basis":"one_off","next_action":"Excluded demo action","next_action_due":"2026-09-04","closed_date":null,"deferred_review_date":null,"archived":false,"demo":true}
+  ],
+  "expected": {
+    "open_count": 4,
+    "open_value_by_currency_and_basis": {"CAD|one_off":9000,"USD|monthly":200},
+    "unknown_open_value_count": 1,
+    "due_today_count": 1,
+    "overdue_count": 1,
+    "missing_next_step_count": 1,
+    "deferred_reviews_due_count": 1,
+    "won_in_period_count": 1,
+    "lost_in_period_count": 1
+  }
+}

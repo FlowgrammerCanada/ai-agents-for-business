@@ -1,0 +1,20 @@
+First read INTEGRATION.md in this guide folder. Use the launch-agent skill from the repo's skills/ folder and reuse completed setup. This guide folder is separate from my permanent working project.
+
+/launch-agent
+
+Build my Multi-Agent Operating Standard using this guide and the launch-agent skill together.
+
+Guide folder, or attached files:
+[PASTE THE FULL PATH TO THE REPO FOLDER AND USE guides/ai-agent-teams/multi-agent-operating-standard/, OR ATTACH THE GUIDE FILES]
+
+Read BUILD-GUIDE.md and its required references. Start by asking what business task I want my agents to handle together. Ask one open follow-up before suggesting a design, then gather the remaining information in small question groups. Carry forward context I have already provided.
+
+Discover the agents I already use, what each does and how they can be reached. Reuse the agents I select. If I have none, help me choose two narrow specialists before creating them. Do not change or interrupt existing agents without agreement.
+
+Build a coordinator that knows the approved roster, chooses the right specialist, sends a complete assignment, receives real results, verifies the work and returns the output to my chosen destination. Help me decide who controls launches and handoffs, who can communicate, what requires my approval, and suitable time, message, retry and usage limits. Configure actual enforcement where supported and label instruction-only gaps.
+
+Use my available runtime and model access. Verify the real connection route and current tool schemas. Do not simulate separate agents in one answer and call them connected. If automatic coordination is unavailable, explain the smallest practical route or a labelled manual fallback.
+
+Use the launch-agent build sheet, overview, outcome, tests and handoff files, with the team records specified in this guide. Run a real business task and the relevant tests for routing, missing information, unauthorized actions, loops, duplicates, verification, stop and recovery. Save evidence and grade the six outcome criteria. Do not claim a live control, connection or schedule without a test.
+
+Finish with my result, run/stop/recovery instructions, test status and the next useful version. Do not start recurring work or send anything externally unless we have agreed the exact trigger, action and destination.

@@ -1,0 +1,5 @@
+rule_id,label,points_or_class,required_evidence,unknown_behavior
+R1,Approved scope fit,1,E001,0 and Unknown
+R2,Repeated or corroborated signal,1,"E001;E002",0 and Unknown
+R3,Decision relevance,1,E003,0 and Unknown
+R4,Unsupported inference guard,0,none,never award

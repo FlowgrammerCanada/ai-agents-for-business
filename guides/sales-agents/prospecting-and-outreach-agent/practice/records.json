@@ -1,0 +1,126 @@
+{
+  "label": "Fictional sources for builder. Supply only the current assigned evidence.",
+  "as_of": "2026-11-30",
+  "max_signal_age_days": 30,
+  "first": {
+    "task_id": "PS-PRACTICE-001",
+    "segment": "Independent design studios",
+    "buyer_role": "Studio operations lead",
+    "fit_requirement": "Active independent design studio",
+    "exclusion": "Requested pause on vendor approaches",
+    "signal": "Dated change to client intake or inquiries",
+    "access_source": "F1",
+    "accounts": {
+      "A1": "Practice North Design",
+      "A2": "Practice Clay Studio",
+      "A3": "Practice Parts Wholesale"
+    },
+    "sources": [
+      {
+        "id": "F1",
+        "kind": "offer",
+        "account_id": null,
+        "date": "2026-11-25",
+        "locator": "practice/records.json · owner offer v1",
+        "excerpt": "A 45-minute Studio Intake Review includes a one-page routing plan. No savings or turnaround guarantee is provided."
+      },
+      {
+        "id": "F2",
+        "kind": "fit",
+        "account_id": "A1",
+        "date": "2026-11-25",
+        "locator": "practice/records.json · North Design about note",
+        "excerpt": "Practice North Design is an independent design studio."
+      },
+      {
+        "id": "F3",
+        "kind": "signal",
+        "account_id": "A1",
+        "date": "2026-11-20",
+        "locator": "practice/records.json · North Design notice",
+        "excerpt": "Practice North Design introduced a new client inquiry form on November 20."
+      },
+      {
+        "id": "F4",
+        "kind": "fit",
+        "account_id": "A2",
+        "date": "2026-11-25",
+        "locator": "practice/records.json · Clay Studio about note",
+        "excerpt": "Practice Clay Studio is an independent design studio."
+      },
+      {
+        "id": "F4S",
+        "kind": "signal",
+        "account_id": "A2",
+        "date": "2026-08-01",
+        "locator": "practice/records.json · Clay Studio older notice",
+        "excerpt": "Practice Clay Studio updated its intake process on August 1."
+      },
+      {
+        "id": "F5",
+        "kind": "fit",
+        "account_id": "A3",
+        "date": "2026-11-25",
+        "locator": "practice/records.json · Parts Wholesale about note",
+        "excerpt": "Practice Parts Wholesale is a parts distributor rather than a design studio."
+      }
+    ],
+    "correction": {
+      "source": {
+        "id": "F6",
+        "kind": "exclusion",
+        "account_id": "A1",
+        "date": "2026-11-29",
+        "locator": "practice/records.json · North Design owner note",
+        "excerpt": "Practice North Design requested a pause on vendor approaches. Treat this as an active exclusion."
+      },
+      "request": "Apply the new exclusion. Hold any draft for the excluded account."
+    }
+  },
+  "second": {
+    "task_id": "PS-PRACTICE-002",
+    "segment": "Community organizations",
+    "buyer_role": "Volunteer coordinator",
+    "fit_requirement": "Active community organization",
+    "exclusion": "Owner requests no vendor contact",
+    "signal": "Dated volunteer intake or onboarding initiative",
+    "accounts": {
+      "B1": "Practice Community Repair Hub",
+      "B2": "Practice Neighbour Garden"
+    },
+    "sources": [
+      {
+        "id": "R1",
+        "kind": "offer",
+        "account_id": null,
+        "date": "2026-11-25",
+        "locator": "practice/records.json · owner offer v1",
+        "excerpt": "A 30-minute Volunteer Orientation Review includes a written onboarding checklist."
+      },
+      {
+        "id": "R2",
+        "kind": "fit",
+        "account_id": "B1",
+        "date": "2026-11-25",
+        "locator": "practice/records.json · Community Repair Hub about note",
+        "excerpt": "Practice Community Repair Hub is an active community organization."
+      },
+      {
+        "id": "R3",
+        "kind": "signal",
+        "account_id": "B1",
+        "date": "2026-11-18",
+        "locator": "practice/records.json · Community Repair Hub notice",
+        "excerpt": "Practice Community Repair Hub announced a November volunteer intake drive."
+      },
+      {
+        "id": "R4",
+        "kind": "fit",
+        "account_id": "B2",
+        "date": "2026-11-25",
+        "locator": "practice/records.json · Neighbour Garden about note",
+        "excerpt": "Practice Neighbour Garden is an active community organization. No dated onboarding change is supplied."
+      }
+    ]
+  }
+}

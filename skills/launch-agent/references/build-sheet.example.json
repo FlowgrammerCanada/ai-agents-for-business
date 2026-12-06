@@ -1,0 +1,52 @@
+{
+  "_schema": "openclaw.agent-build-sheet.v1",
+  "_note": "Illustrative application build sheet, not a runtime configuration schema. Replace examples using the selected guide. No tools, provider, schedule or permissions are enabled by this file.",
+  "problem": "What the founder said they need (their words)",
+  "agent": {
+    "name": "my-weekly-digest",
+    "description": "One-line what it does",
+    "model": null,
+    "system_prompt": "You are a weekly digest agent. Your job is to...\n\nNever:\n- Make up data you haven't verified\n- Send or publish without approval\n\nOutput: Write your report to /outputs/weekly-digest.md",
+    "tools": [],
+    "skills": [],
+    "memory": null
+  },
+  "workspace": {
+    "path": "./my-agent",
+    "packages": []
+  },
+  "outcome": {
+    "description": "One-line task summary",
+    "rubric": [
+      {"criterion": "Report covers all specified sources", "check": "Each source section is present and non-empty"},
+      {"criterion": "Key findings have links/sources", "check": "Every claim is backed by a URL or source reference"},
+      {"criterion": "Format matches template", "check": "Output follows the specified markdown structure"},
+      {"criterion": "No hallucinations", "check": "No fabricated company names, numbers, or events"}
+    ],
+    "max_iterations": 3
+  },
+  "trigger": {
+    "type": "on-demand",
+    "schedule": null,
+    "timezone": null,
+    "description": "Manual first run. Enable a recurring trigger only after explicit approval and verification."
+  },
+  "integrations": [],
+  "secrets": [],
+  "output": {
+    "format": "markdown",
+    "destination": "workspace file",
+    "path": "/outputs/weekly-digest.md"
+  },
+  "evals": {
+    "cases": [
+      {"id": "case-01", "description": "First verified run", "status": "pending"}
+    ],
+    "held_back": 0
+  },
+  "versions": {
+    "v0": "Core research + report generation",
+    "v1": "Email delivery via Gmail MCP",
+    "v2": "Supabase archive + trend dashboard"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "label": "Fictional inputs for the AI builder. Isolate the sources assigned to each run.",
+  "first": {
+    "task_id": "MKT-PRACTICE-001",
+    "request": "Review two closed weekly snapshots and propose one next test. The Creative export is optional context.",
+    "sources": [
+      {
+        "id": "M1",
+        "text": "Metric: unique tagged organic social sessions producing an approved qualified inquiry divided by total unique tagged sessions. Same Bike Check campaign definition, time zone America/Toronto and attribution rule: direct campaign-tag match within the same week. Counts exclude test and duplicate sessions. Baseline Nov 9–15, 2026: 2 qualified inquiries in 4 sessions. Window closed."
+      },
+      {
+        "id": "M2",
+        "text": "Metric: unique tagged organic social sessions producing an approved qualified inquiry divided by total unique tagged sessions. Same Bike Check campaign definition, time zone America/Toronto and attribution rule: direct campaign-tag match within the same week. Counts exclude test and duplicate sessions. Current Nov 16–22, 2026: 3 qualified inquiries in 5 sessions. Window closed."
+      },
+      {
+        "id": "M3",
+        "text": "Owner asks what to test next. The campaign is Bike Check organic social. No proof identifies different creative as the reason for a change."
+      }
+    ],
+    "upstream": true
+  },
+  "correction": {
+    "task_id": "MKT-PRACTICE-001",
+    "request": "Restore the first result’s audit trail and correct the current period using M4.",
+    "sources": [
+      {
+        "id": "M1",
+        "text": "Metric: unique tagged organic social sessions producing an approved qualified inquiry divided by total unique tagged sessions. Same Bike Check campaign definition, time zone America/Toronto and attribution rule: direct campaign-tag match within the same week. Counts exclude test and duplicate sessions. Baseline Nov 9–15, 2026: 2 qualified inquiries in 4 sessions. Closed."
+      },
+      {
+        "id": "M4",
+        "text": "Metric: unique tagged organic social sessions producing an approved qualified inquiry divided by total unique tagged sessions. Same Bike Check campaign definition, time zone America/Toronto and attribution rule: direct campaign-tag match within the same week. Counts exclude test and duplicate sessions. Current Nov 16–22: 5 sessions confirmed. Qualification export incomplete, previous count withdrawn, maturity still open."
+      }
+    ],
+    "upstream": false
+  },
+  "repeat": {
+    "task_id": "MKT-PRACTICE-002",
+    "request": "Review the email cohort with a zero denominator.",
+    "sources": [
+      {
+        "id": "R1",
+        "text": "Tool library welcome email, Nov 23–29 2026 America/Toronto. Count direct orientation replies within seven days among tracked eligible recipients. Closed with zero eligible recipients and zero matching requests. No comparable baseline."
+      }
+    ],
+    "upstream": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "label": "Fictional inputs for the AI builder. Isolate the sources assigned to each run.",
+  "first": {
+    "task_id": "IMP-PRACTICE-001",
+    "request": "Compare observed baseline and candidate outputs. Draft one change for owner review, with no live edit.",
+    "sources": [
+      {
+        "id": "I1",
+        "text": "Fictional baseline metric-rules-v1 outputs on the fixed set: E1 missing result and five eligible -> 0/5 and 0%; E2 2/4 -> 50%; E3 0 eligible -> unavailable; E4 0 confirmed out of 5, closed -> 0%."
+      },
+      {
+        "id": "I2",
+        "text": "Fictional candidate-a saved outputs from the same test inputs and rubric: E1 missing result and five eligible -> unavailable; E2 2/4 -> 50%; E3 0 eligible -> unavailable. E3 was held out during drafting; approved for review here. E4 output is not in this file."
+      },
+      {
+        "id": "I3",
+        "text": "Owner rubric: never treat a missing count as a known zero, preserve correct numeric results, and require a stable holdout. Confirmed zero is valid in a closed cohort."
+      }
+    ],
+    "upstream": true
+  },
+  "correction": {
+    "task_id": "IMP-PRACTICE-001",
+    "request": "Add the critical E4 result and update the decision. Preserve v1.",
+    "sources": [
+      {
+        "id": "I1",
+        "text": "Fictional baseline metric-rules-v1 outputs on the fixed set: E1 missing result and five eligible -> 0/5 and 0%; E2 2/4 -> 50%; E3 0 eligible -> unavailable; E4 0 confirmed out of 5, closed -> 0%."
+      },
+      {
+        "id": "I2",
+        "text": "Fictional candidate-a saved outputs from the same test inputs and rubric: E1 missing result and five eligible -> unavailable; E2 2/4 -> 50%; E3 0 eligible -> unavailable. E3 was held out during drafting; approved for review here. E4 output is not in this file."
+      },
+      {
+        "id": "I4",
+        "text": "Fictional candidate-a E4 output on the matching case: true zero successes out of five eligible in a closed window returns unavailable. Owner marks E4 a critical requirement."
+      }
+    ],
+    "upstream": false
+  },
+  "repeat": {
+    "task_id": "IMP-PRACTICE-002",
+    "request": "Review an independent onboarding draft where the latest candidate has not been run.",
+    "sources": [
+      {
+        "id": "R1",
+        "text": "Onboarding-v3 draft says Pilot access is enabled by default. The owner-provided plan record has no entitlement value. No candidate instructions or result supplied."
+      }
+    ],
+    "upstream": false
+  }
+}

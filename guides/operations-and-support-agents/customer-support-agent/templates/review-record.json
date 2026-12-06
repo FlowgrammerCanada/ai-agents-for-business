@@ -1,0 +1,29 @@
+{
+  "contract": "customer-success-support.v1",
+  "task_id": "",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [],
+  "evidence_ids": [],
+  "details": {
+    "case_id": "",
+    "account_ref": null,
+    "category": "",
+    "priority": "",
+    "disposition": "needs-input",
+    "answer": null,
+    "approved_points": [],
+    "escalation": null,
+    "customer_signal": null,
+    "reuse_ref": null
+  },
+  "next_action": "",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

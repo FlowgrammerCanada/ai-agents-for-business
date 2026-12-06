@@ -1,0 +1,55 @@
+{
+  "contract": "customer-success-support.v1",
+  "task_id": "SUP-PRACTICE-001",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [
+    {
+      "id": "S1",
+      "locator": "practice/inputs.json · S1"
+    },
+    {
+      "id": "S2",
+      "locator": "practice/inputs.json · S2"
+    },
+    {
+      "id": "UP",
+      "locator": "practice/UPSTREAM-HANDOFF.json"
+    }
+  ],
+  "evidence_ids": [
+    "S1",
+    "S2",
+    "UP"
+  ],
+  "details": {
+    "case_id": "SUP-01",
+    "account_ref": "A1",
+    "category": "onboarding",
+    "priority": "routine",
+    "disposition": "draft-answer",
+    "answer": "To start the pilot, open Settings, then Templates. Start with Sample routing plan. If Templates is missing, tell us the plan name shown in Settings so we can check which instructions apply.",
+    "approved_points": [
+      {
+        "text": "Pilot users with access can find Sample routing plan in Settings > Templates.",
+        "source_id": "S2"
+      }
+    ],
+    "escalation": null,
+    "customer_signal": "Customer could not find the first onboarding step.",
+    "reuse_ref": {
+      "contract": "crm-follow-up.v1",
+      "task_id": "CRM-PRACTICE-001",
+      "version": "v1"
+    }
+  },
+  "next_action": "Onboarding owner reviews the answer draft.",
+  "live_actions": [],
+  "review": {
+    "status": "accepted",
+    "task_id": "SUP-PRACTICE-001",
+    "version": "v1",
+    "reviewer": "Fictional owner",
+    "reference": "SUP-PRACTICE-001-v1-REVIEW"
+  }
+}

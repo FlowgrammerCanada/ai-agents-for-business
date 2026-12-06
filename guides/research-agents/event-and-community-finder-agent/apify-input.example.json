@@ -1,0 +1,10 @@
+{
+  "queries": "Toronto AI founder events July 2026",
+  "maxPagesPerQuery": 1,
+  "countryCode": "ca",
+  "languageCode": "en",
+  "quickDateRange": "m1",
+  "aiOverview": false,
+  "forceExactMatch": false,
+  "includeUnfilteredResults": false
+}

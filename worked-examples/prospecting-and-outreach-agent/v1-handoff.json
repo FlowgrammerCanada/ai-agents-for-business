@@ -1,0 +1,112 @@
+{
+  "task_id": "PS-PRACTICE-001",
+  "version": "v1",
+  "segment": "Independent design studios",
+  "as_of": "2026-11-30",
+  "next_step": "Owner reviews the evidence and wording.",
+  "use_scope": "internal-review",
+  "research": {
+    "status": "completed",
+    "outcome": "qualified"
+  },
+  "accounts": [
+    {
+      "id": "A1",
+      "name": "Practice North Design",
+      "buyer_role": "Studio operations lead",
+      "priority": "prioritize",
+      "fit_source_ids": [
+        "F2"
+      ],
+      "signal_id": "F3",
+      "exclusion_id": null,
+      "rationale": "Current intake change.",
+      "next_step": "Review the draft and evidence."
+    },
+    {
+      "id": "A2",
+      "name": "Practice Clay Studio",
+      "buyer_role": "Studio operations lead",
+      "priority": "research",
+      "fit_source_ids": [
+        "F4"
+      ],
+      "signal_id": "F4S",
+      "exclusion_id": null,
+      "rationale": "Signal is older than the approved window.",
+      "next_step": "Check for a current intake change."
+    },
+    {
+      "id": "A3",
+      "name": "Practice Parts Wholesale",
+      "buyer_role": "Studio operations lead",
+      "priority": "skip",
+      "fit_source_ids": [
+        "F5"
+      ],
+      "signal_id": null,
+      "exclusion_id": null,
+      "rationale": "Unrelated business type.",
+      "next_step": "Leave off the pursuit list."
+    }
+  ],
+  "sources": [
+    {
+      "id": "F1",
+      "kind": "offer",
+      "account_id": null,
+      "date": "2026-11-25",
+      "locator": "practice/records.json · owner offer v1"
+    },
+    {
+      "id": "F2",
+      "kind": "fit",
+      "account_id": "A1",
+      "date": "2026-11-25",
+      "locator": "practice/records.json · North Design about note"
+    },
+    {
+      "id": "F3",
+      "kind": "signal",
+      "account_id": "A1",
+      "date": "2026-11-20",
+      "locator": "practice/records.json · North Design notice"
+    },
+    {
+      "id": "F4",
+      "kind": "fit",
+      "account_id": "A2",
+      "date": "2026-11-25",
+      "locator": "practice/records.json · Clay Studio about note"
+    },
+    {
+      "id": "F4S",
+      "kind": "signal",
+      "account_id": "A2",
+      "date": "2026-08-01",
+      "locator": "practice/records.json · Clay Studio older notice"
+    },
+    {
+      "id": "F5",
+      "kind": "fit",
+      "account_id": "A3",
+      "date": "2026-11-25",
+      "locator": "practice/records.json · Parts Wholesale about note"
+    }
+  ],
+  "outreach": {
+    "account_id": "A1",
+    "buyer_role": "Studio operations lead",
+    "signal_id": "F3",
+    "offer_source_ids": [
+      "F1"
+    ],
+    "subject": "Routing new inquiries",
+    "body": "I saw that Practice North Design introduced a new client inquiry form on November 20.\n\nI offer a 45-minute Studio Intake Review and a one-page routing plan. Would a sample routing plan help?",
+    "cta": "Would a sample routing plan help?"
+  },
+  "review": {
+    "status": "accepted",
+    "reference": "PRACTICE-REVIEW-001"
+  }
+}

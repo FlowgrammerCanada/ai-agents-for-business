@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SEO Opportunity Finder normalized run",
+  "type": "object",
+  "required": ["runId", "status", "scope", "pages", "opportunities", "evidence"],
+  "properties": {
+    "runId": {"type": "string"},
+    "status": {"enum": ["succeeded", "partial", "empty", "failed"]},
+    "scope": {"type": "object"},
+    "pages": {"type": "array", "items": {"type": "object", "required": ["recordId", "evidenceId", "sourceUrl", "collectedAt", "rawRecordIndex"]}},
+    "opportunities": {"type": "array", "items": {"type": "object", "required": ["opportunityId", "title", "score", "evidenceIds", "confidence"]}},
+    "evidence": {"type": "array", "items": {"type": "object", "required": ["evidenceId", "recordId", "fieldPath", "sourceUrl", "collectedAt"]}},
+    "reconciliation": {"type": "object"}
+  }
+}

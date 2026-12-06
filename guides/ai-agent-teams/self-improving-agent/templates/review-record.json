@@ -1,0 +1,31 @@
+{
+  "contract": "self-improvement.v1",
+  "task_id": "",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [],
+  "evidence_ids": [],
+  "details": {
+    "target": "",
+    "baseline_version": null,
+    "candidate_version": null,
+    "goal": "",
+    "finding": "",
+    "proposed_edit": null,
+    "validation_condition": null,
+    "checks": [],
+    "decision": "insufficient-evidence",
+    "risk": "",
+    "rollback": null,
+    "upstream_ref": null
+  },
+  "next_action": "",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

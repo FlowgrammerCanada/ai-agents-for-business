@@ -1,0 +1,26 @@
+{
+  "contract": "finance-operations.v1",
+  "task_id": "",
+  "version": "v1",
+  "status": "ready-for-review",
+  "sources": [],
+  "evidence_ids": [],
+  "details": {
+    "mode": "",
+    "period": "",
+    "transactions": [],
+    "balances": [],
+    "exceptions": [],
+    "actions": [],
+    "upstream_ref": null
+  },
+  "next_action": "",
+  "live_actions": [],
+  "review": {
+    "status": "pending",
+    "task_id": null,
+    "version": null,
+    "reviewer": null,
+    "reference": null
+  }
+}

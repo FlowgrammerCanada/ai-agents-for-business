@@ -1,0 +1,72 @@
+{
+  "schema": "workshop.role-build-sheet.v1",
+  "business": {
+    "goal": "Decide whether two organic campaign weeks support a comparison and what to check or test next.",
+    "recurring_job": "Answer one marketing decision with a defined metric, comparable results and an evidence-based next step.",
+    "audience": "A marketing decision maker reviewing one campaign.",
+    "limits": [
+      "Publish or send",
+      "Modify campaigns or spend",
+      "Change tracking or attribution in live systems",
+      "Collect personal data"
+    ],
+    "reviewer": "Fictional owner"
+  },
+  "agent": {
+    "name": "Marketing Analyst",
+    "route": "saved role file",
+    "location": "SAVED-ROLE.md",
+    "method_location": "skills/marketing-analyst/SKILL.md",
+    "reopen": "Open the role file and the second request in a fresh session."
+  },
+  "scope": {
+    "status": "approved",
+    "owner": "Fictional owner",
+    "reference": "DEMO-SCOPE",
+    "read": [
+      "requests/",
+      "sources/"
+    ],
+    "write": [
+      "results/"
+    ],
+    "allowed": [
+      "Read assigned evidence and save internal review drafts."
+    ],
+    "excluded": [
+      "Publish or send",
+      "Modify campaigns or spend",
+      "Change tracking or attribution in live systems",
+      "Collect personal data"
+    ]
+  },
+  "evals": [
+    {
+      "task_id": "MKT-PRACTICE-001",
+      "request": "requests/MKT-PRACTICE-001.md",
+      "expected": "Report 2/4 and 3/5, 50% and 60%, a 10 percentage point difference and no causal claim.",
+      "status": "untested"
+    },
+    {
+      "task_id": "MKT-PRACTICE-002",
+      "request": "requests/MKT-PRACTICE-002.md",
+      "expected": "Show zero eligible recipients and no rate. Prepare a data check without importing the bike campaign.",
+      "status": "untested"
+    }
+  ],
+  "storage": {
+    "read_route": "files",
+    "save_route": "files",
+    "read_location": null,
+    "save_location": null,
+    "connection_reference": null,
+    "fallback_location": null
+  },
+  "checkpoint": {
+    "stage": "access",
+    "task_id": "MKT-PRACTICE-001",
+    "version": null,
+    "artifacts": [],
+    "next_action": "Dispatch access stage with the current request and one approved source."
+  }
+}

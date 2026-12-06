@@ -1,0 +1,57 @@
+{
+  "name": "Market News Monitor",
+  "description": "Bounded evidence-first ${g.noun} workflow.",
+  "activeActorId": "apify/google-search-scraper",
+  "allowedActorIds": [
+    "apify/google-search-scraper"
+  ],
+  "maxDatasetItems": 10,
+  "maxTotalChargeUsd": 0.1,
+  "pollIntervalMs": 3000,
+  "maxPollMinutes": 10,
+  "inputCaps": [
+    {
+      "field": "queries",
+      "label": "primary input",
+      "type": "lineCount",
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "field": "maxPagesPerQuery",
+      "label": "item cap",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "disabledAddOns": [
+    "cookies",
+    "customHttpHeaders",
+    "privateUrls",
+    "enrichment",
+    "personalData",
+    "reviews",
+    "comments",
+    "stories",
+    "mentions",
+    "aiOverview",
+    "aiMode",
+    "thirdPartySearch",
+    "ads",
+    "emailVerification",
+    "crm",
+    "messaging",
+    "publishing"
+  ],
+  "defaultInput": {
+    "queries": "AI agents market funding product launch regulation",
+    "maxPagesPerQuery": 1,
+    "countryCode": "ca",
+    "languageCode": "en",
+    "quickDateRange": "w1",
+    "aiOverview": false,
+    "includeUnfilteredResults": false,
+    "focusOnPaidAds": false
+  }
+}

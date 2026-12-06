@@ -1,0 +1,31 @@
+I have the `launch-agent` skill from this guide folder.
+
+This `launch-agent` skill was originally built for OpenClaw. Review it, adapt it to this environment if needed, and install, configure, or emulate it so it works reliably in this AI builder.
+
+My local path to the skill is:
+[PASTE FULL LOCAL PATH TO THE REPO FOLDER]/guides/sales-agents/outbound-research-agent/skills/launch-agent
+
+Step 1: Review before changing anything
+- Read `SKILL.md` completely.
+- Read every reference file that `SKILL.md` requires for the workflow.
+- Identify the interview, build-sheet, v0, outcome/eval, iteration, delivery, scheduling, and wrap-up behaviours that must be preserved.
+
+Step 2: Adapt OpenClaw-specific mechanisms
+- Map OpenClaw skills, sessions, tools, schedules, secrets, integrations, and workspace conventions to this builder’s native equivalents.
+- Preserve the behaviour and safety rules even when the names or mechanisms differ.
+- Keep credentials late-bound and out of chat.
+- Keep all send, publish, outreach, registration, and CRM-write actions approval-gated.
+- Do not weaken the outcome rubric or real-run verification process.
+
+Step 3: Install or configure the adapted capability
+- Use this environment’s supported skill, rule, command, agent, or project-instruction format.
+- If this builder cannot install skills, emulate `launch-agent` as durable project instructions and explain how it will be invoked.
+- Do not start building an agent yet.
+
+Step 4: Confirm back to me
+- Is `launch-agent` now usable here?
+- What OpenClaw-specific parts were adapted, and what replaced them?
+- How do I invoke it in this builder?
+- Are there any limitations I should know before starting?
+
+Then stop and wait for my next instruction.

@@ -1,0 +1,2 @@
+run_id,opportunity_id,question_ids,gap_type,asset_type,working_title,score,confidence,evidence_ids,proof_required,next_action
+fixture-run-001,O001,Q001,competitor_only_gap,service_page,Example service page,72,Medium,E001,Verified customer proof,Review brief

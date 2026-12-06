@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "approved": false,
+  "name": "Fictional website-project pipeline",
+  "timezone": "America/Toronto",
+  "default_currency": "CAD",
+  "default_value_basis": "one_off",
+  "statuses": ["open", "won", "lost", "deferred"],
+  "opportunity_entry": "A relevant customer enquiry about a specific possible website project",
+  "won_rule": "Signed agreement received; record evidence and closed date",
+  "lost_rule": "Sale ended without agreement; record closed date and reason, allowing unknown with a note",
+  "deferred_rule": "Not active now; require reason, owner and review date",
+  "stages": [
+    {
+      "id": "enquiry_received",
+      "name": "Enquiry received",
+      "entry_evidence": "Customer asks about a specific possible project",
+      "exit_condition": "Need and mutual interest confirmed, or opportunity closed/deferred",
+      "required_fields": ["title", "customer", "offer", "owner", "evidence"],
+      "usual_next_action": "Clarify the website need",
+      "inactivity_warning_days": null
+    },
+    {
+      "id": "fit_confirmed",
+      "name": "Fit confirmed",
+      "entry_evidence": "Conversation confirms relevant need and mutual interest",
+      "exit_condition": "Scope confirmed by customer, or opportunity closed/deferred",
+      "required_fields": ["title", "customer", "offer", "owner", "evidence"],
+      "usual_next_action": "Confirm what the project includes",
+      "inactivity_warning_days": null
+    },
+    {
+      "id": "scope_agreed",
+      "name": "Scope agreed",
+      "entry_evidence": "Customer confirms scope to be priced",
+      "exit_condition": "Proposal delivered, or opportunity closed/deferred",
+      "required_fields": ["title", "customer", "offer", "owner", "evidence"],
+      "usual_next_action": "Prepare and deliver the proposal",
+      "inactivity_warning_days": null
+    },
+    {
+      "id": "proposal_delivered",
+      "name": "Proposal delivered",
+      "entry_evidence": "Specific proposal sent; sent date and identifying note recorded",
+      "exit_condition": "Signed agreement, documented decline or agreed deferral",
+      "required_fields": ["title", "customer", "offer", "owner", "evidence", "proposal_sent_date", "amount", "currency", "value_basis"],
+      "usual_next_action": "Ask about the customer's decision at the agreed time",
+      "inactivity_warning_days": null
+    }
+  ],
+  "missing_next_step_policy": "Warn on open records missing action or date; do not invent either",
+  "contact_policy": "No outbound task for do-not-contact records",
+  "external_actions_enabled": false,
+  "schedule_enabled": false
+}
